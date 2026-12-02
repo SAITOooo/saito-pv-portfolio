@@ -1,0 +1,3712 @@
+{
+  "settings": {
+    "siteName": "SAITO齐藤",
+    "role": "PV Director · Motion Editor",
+    "tagline": "喊我齐藤就可以，感谢你的喜欢与支持！",
+    "headline": "Movie\nSHOWREEL",
+    "intro": "专注于为虚拟主播、游戏与音乐企划，制作有节奏、有情绪的PV。\n从分镜、特效、合成到最终交付。",
+    "email": "3312308286@qq.com",
+    "location": "Shenzhen, China",
+    "avatar": "/images/about.jpg",
+    "bookingNote": "档期状态随时更新。",
+    "footerNote": "接受PV委托",
+    "socials": [
+      {
+        "label": "Bilibili",
+        "url": "https://space.bilibili.com/29826252"
+      }
+    ],
+    "showSchedule": true
+  },
+  "categories": [
+    {
+      "name": "虚拟主播",
+      "count": 72
+    },
+    {
+      "name": "游戏类",
+      "count": 6
+    },
+    {
+      "name": "同人/OC",
+      "count": 9
+    },
+    {
+      "name": "原创手书",
+      "count": 17
+    },
+    {
+      "name": "术力口",
+      "count": 5
+    },
+    {
+      "name": "其他",
+      "count": 0
+    },
+    {
+      "name": "一图流",
+      "count": 54
+    },
+    {
+      "name": "多图流",
+      "count": 16
+    },
+    {
+      "name": "演唱会VJ",
+      "count": 3
+    }
+  ],
+  "works": [
+    {
+      "id": "893f7413",
+      "title": "【呜米x咩栗】「不再生」【原创曲/手书PV】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "直至死亡让我们重逢\n\nMeUmy第三张专辑「第三人称」第四支原创曲\n原唱：咩栗/呜米\n作曲：AiChen,CYrus\n作词：北极星Polaris_D\n编曲：AiChen,CYrus\n制作人：AiChen\n音频编辑：月才企划\n混音：AiChen/阿姆斯特朗\n母带：阿姆斯特朗\n曲绘+世界观：双响人，BV1K4cveKET1\n故事脚本：净界\n视频：齐藤樂樂\n出品：@VirtualUnion\n————————————————————\n♢不安全出口 【已发布】BV1AQNW6WEhu\n♢種【已发布】BV1Sqeq6GEhf\n♢毒芽【已发布】BV1oKaq61EnH\n♢不再生\n♢????",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ad85041db81076107b7ff37e3ebaf8aae1c30b8e.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1H9s36AEGj",
+      "platform": "bilibili",
+      "videoId": "BV1H9s36AEGj",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1H9s36AEGj&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 158986,
+        "likes": 11780,
+        "comments": 1668,
+        "favorites": 6703,
+        "coins": 6481,
+        "shares": 863,
+        "publishedAt": "2026-11-20",
+        "fetchedAt": "2026-12-01T23:54:31.280Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:40:31.328Z",
+      "publishedAt": "2026-11-20",
+      "coverColor": "#546784",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "932e5d9b",
+      "title": "【咩栗x呜米】毒芽【原创曲/手书pv】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "这不死之爱是天赋？是礼物？亦或是...毒药？\n\nMeUmy第三张专辑「第三人称」第三支原创曲\n原唱：咩栗/呜米\n制作人/作曲：AiChen\n作词：北极星Polaris_D\n编曲/和声编配：CYrus,AiChen\n和声：叮当\n音频编辑：月才企划\n混音/母带：阿姆斯特朗\n曲绘/世界观：双响人 BV1cECZBBEtd\n故事脚本：净界 https://b23.tv/mCduWHf\n剪影插图：汐奈/シマシマ\n视频：lu铃子\n视频监修：齐藤楽楽\n出品：@VirtualUnion\n\n————————————————————\n♢不安全出口 【已发布】BV1AQNW6WEhu\n♢種【已发布】BV1Sqeq6GEhf\n♦毒芽\n♢不再生\n♢????",
+      "thumb": "https://i0.hdslb.com/bfs/archive/0bf44ee970264bc3fe67f1c34bd51901b8f55e96.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1oKaq61EnH",
+      "platform": "bilibili",
+      "videoId": "BV1oKaq61EnH",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1oKaq61EnH&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 291873,
+        "likes": 24932,
+        "comments": 960,
+        "favorites": 11474,
+        "coins": 7012,
+        "shares": 808,
+        "publishedAt": "2026-10-02",
+        "fetchedAt": "2026-12-01T23:54:31.384Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:40:12.178Z",
+      "publishedAt": "2026-10-02",
+      "coverColor": "#733e40",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "ee036e4a",
+      "title": "【呜米x咩栗】「種」【原创曲/手书PV】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "——死是冢，而爱是种。\n爱与死永远一致\n\nMeUmy第三张专辑「第三人称」第二支原创曲\n原唱：咩栗/呜米\n作曲：AiChen\n作词：冬野霧中\n编曲：AiChen\n制作人：AiChen\n音频编辑：月才企划\n混音：果屋OFFICE\n母带：阿姆斯特朗\n曲绘+世界观：双响人\n故事脚本：净界\n视频：齐藤樂樂\n出品：@VirtualUnion  \n————————————————————\n♢不安全出口 【已发布】BV1AQNW6WEhu\n♢種【已发布】BV1Sqeq6GEhf\n♢毒芽【已发布】BV1oKaq61EnH\n♢不再生\n♢????",
+      "thumb": "https://i2.hdslb.com/bfs/archive/563649baf6807803c4a0869bca88cc08c2a1d4f2.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1Sqeq6GEhf",
+      "platform": "bilibili",
+      "videoId": "BV1Sqeq6GEhf",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Sqeq6GEhf&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 215912,
+        "likes": 16112,
+        "comments": 939,
+        "favorites": 8581,
+        "coins": 6980,
+        "shares": 895,
+        "publishedAt": "2026-09-26",
+        "fetchedAt": "2026-12-01T23:54:31.280Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:39:50.686Z",
+      "publishedAt": "2026-09-26",
+      "coverColor": "#956364",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "7782bb04",
+      "title": "【咩栗x呜米】不安全出口【原创曲/手书pv】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "祝我们出逃一切愉悦顺利——\n\nMeUmy第三张专辑「第三人称」首支原创曲\n原唱：咩栗/呜米\n制作人：AiChen\n作曲：AiChen\n编曲：AiChen\n作词：北极星Polaris_D\n混音/母带：阿姆斯特朗\n音频编辑：月才企划\n曲绘：双响人\n世界观：双响人  BV1KogkzrE9p\n故事脚本：净界  https://b23.tv/ysfKLpo  \n雪山场景：シマシマ\n视频/场景制作：齐藤樂樂\n出品：@VirtualUnion",
+      "thumb": "https://i1.hdslb.com/bfs/archive/e741b53161a64cfad4d2ca53f83e5b7d05973d4a.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1AQNW6WEhu",
+      "platform": "bilibili",
+      "videoId": "BV1AQNW6WEhu",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AQNW6WEhu&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 414127,
+        "likes": 32565,
+        "comments": 1592,
+        "favorites": 13712,
+        "coins": 9281,
+        "shares": 1094,
+        "publishedAt": "2026-07-17",
+        "fetchedAt": "2026-12-01T23:54:31.097Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:39:34.165Z",
+      "publishedAt": "2026-07-17",
+      "coverColor": "#a8183e",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "cea725cd",
+      "title": "“如果让你选出五个你最爱的人”",
+      "client": "呜米",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "初衷从未更改\n祝愿你能成为自己的光\n好好爱自己❤\n如果你成为小米星，呜米也会爱你\n\n原唱：银河快递/张碧晨\n翻唱：呜米\n混音+和声编写：Tachibana太太\n曲绘：玉枫\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/a3c4d67e4e74f6a9032c90be9f1ba86022441617.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1EUVc6iELB",
+      "platform": "bilibili",
+      "videoId": "BV1EUVc6iELB",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1EUVc6iELB&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 288299,
+        "likes": 25623,
+        "comments": 4201,
+        "favorites": 13152,
+        "coins": 9843,
+        "shares": 1415,
+        "publishedAt": "2026-05-27",
+        "fetchedAt": "2026-12-01T23:54:31.094Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:39:16.169Z",
+      "publishedAt": "2026-05-27",
+      "coverColor": "#abb8d4",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "呜米"
+      ]
+    },
+    {
+      "id": "0590ea81",
+      "title": "用无数谎言吊唁未曾言明的真心吧「ソラゴト/虚言」【生日翻唱】",
+      "client": "咩栗",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "「ソラゴト」——虚言/Fake\n\n嗨，小绵花，今天是我的第六个生日啦，祝我生日快乐！\n \n一直都很喜欢生日，纪念日这样特殊的日子，因为特殊所以可以说些不曾说的，做些没能做的。\n \n成为虚拟主播前，或是作为虚拟主播的很长一段日子里，我都自觉是个有点紧绷的人，总想着意义，总想要答案，总希望事事都有一个注定的结果。\n \n虽说每一年生日都在和大家探讨有关自由的议题，劝解他人也劝解自己，“不自由”这个词却如影随形。\n \n但，我也在重复的思考里意识到——其实渴望自由的心才是真正的不自由，就像对幸福的热望也是不幸一般。\n \n这一年来我开始尝试不再强求，开始把那些本想着一定要做到的事，必须实现的约定抛诸脑后，“在命运可控范围内长久吧”，我只是这样想。\n \n那些平淡乏味的、真假参半的、虚构又糅杂着真心的日子清晰又深刻地刻在脑海里，留下仍在此处的你和我。\n \n尚未可知的未来竟也让我感到轻松。\n \n谢谢。\n \n不知道上面写的哪一部分是自以为释然的漂亮话，把这首《虚言》唱给你，希望你喜欢这首歌！\n\n“在心满意足为止之前，让我们留在此处吧。”\n今年也感谢你陪我过生日！祝你新年咩栗！\n\n本家：BV16V4y1T7TF\n翻唱：咩栗\n混音：Tachibana太太\n曲绘：双响人\nPV：齐藤樂樂\n\n今晚七点会有生日新衣发布！有空的话来直播间坐坐吧！",
+      "thumb": "https://i1.hdslb.com/bfs/archive/cec024b2986944f3c01b5f54d6e58f714c5c3004.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1JdZWBLEBS",
+      "platform": "bilibili",
+      "videoId": "BV1JdZWBLEBS",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JdZWBLEBS&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 183443,
+        "likes": 16063,
+        "comments": 2045,
+        "favorites": 5999,
+        "coins": 6664,
+        "shares": 573,
+        "publishedAt": "2026-02-21",
+        "fetchedAt": "2026-12-01T23:54:30.855Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:38:50.950Z",
+      "publishedAt": "2026-02-21",
+      "coverColor": "#3e5179",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "咩栗"
+      ]
+    },
+    {
+      "id": "2b83a849",
+      "title": "「神说」“恶鬼拜佛，世间罪与爱同歌”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "金刚怒目，所以降伏四魔；菩萨低眉，所以慈悲六道\n\n原唱：心俞\n修对：葡萄\n混音：蓝欣\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/62f65d144a66f5a5614b32df0718e6dbf47269e7.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV13BWX6hEic",
+      "platform": "bilibili",
+      "videoId": "BV13BWX6hEic",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13BWX6hEic&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 144081,
+        "likes": 12667,
+        "comments": 369,
+        "favorites": 8128,
+        "coins": 4776,
+        "shares": 325,
+        "publishedAt": "2026-11-13",
+        "fetchedAt": "2026-12-01T23:54:30.412Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:34:51.006Z",
+      "publishedAt": "2026-11-13",
+      "coverColor": "#c9ab83",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "55459731",
+      "title": "【神印王座】圣采儿龙皓晨七夕变装手书 可爱到炸",
+      "client": "其他",
+      "categories": [
+        "同人/OC",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "画师：魔法秦始皇\nPv：齐藤樂樂\n稿主：weibo龙猫饲养日记",
+      "thumb": "https://i2.hdslb.com/bfs/archive/c0060cce46f65659007e73234dcacbc5cb54647f.jpg",
+      "featured": false,
+      "published": true,
+      "category": "同人/OC",
+      "url": "https://www.bilibili.com/video/BV1JS8J6iEzn",
+      "platform": "bilibili",
+      "videoId": "BV1JS8J6iEzn",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JS8J6iEzn&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 395,
+        "likes": 30,
+        "comments": 2,
+        "favorites": 24,
+        "coins": 10,
+        "shares": 5,
+        "publishedAt": "2026-08-19",
+        "fetchedAt": "2026-12-01T23:54:30.407Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:34:01.355Z",
+      "publishedAt": "2026-08-19",
+      "coverColor": "#dbc2a0",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "daae6490",
+      "title": "【有奖互动】「荒野测试」现已开启！今日深渊宜逗猫！",
+      "client": "深渊之歌",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "✦ 测试信息✦\n测试时间：2026年11月12日 10:00\n测试类型：计费、删档、限量测试\n\n✦ 测试须知✦\n1. 本次「荒野测试」资格仅限获取资格的工匠大人本人使用，禁止售卖、共享、租借等任意形式的转让行为，上述行为一经查实将会被取消测试资格。\n2. 本次「荒野测试」的测试资格将会绑定工匠大人首次注册登录的账号上，一旦绑定将无法更换，还请工匠大人注意。\n3. 本次「荒野测试」所展示的内容均为开发中版本，测试内容不代表游戏的最终品质。\n\n==参与评论互动 抽周边吧唧==\n亲爱的工匠大人，感谢您对我们的支持与关注！\n米托拉来给大家送福利啦~~\n \n✦ 活动时间 ✦\n2026年11月12日 10:00 - 2026年12月10日 10:00\n \n✦ 参与方式 ✦\n活动期间，在本视频的评论区晒出自己的「荒野测试」游戏内截图，晒晒契约者练度或者营地搭建或者配队或者装备等等，即视为成功参与。\n \n✦ 活动奖励 ✦\n超幸运奖（5名）：《深渊之歌》首套吧唧套组X1套\n幸运奖（10名）：《深渊之歌》随机吧唧X1个\n \n✦ 注意事项 ✦\n1、禁止发布一切违反法律法规或社区规则的内容；\n2、评论内容必须与《深渊之歌》游戏相关，且需要符合参与要求；\n3、多次回帖视为单次参与，楼中楼回复和单独开帖回复视为参与无效；\n4、活动结束后，米托拉会在评论区随机选择幸运工匠大人，届时请中奖的工匠大人私信本账号，提供收货地址，我们会在20个工作日内安排奖励发放。",
+      "thumb": "https://i1.hdslb.com/bfs/archive/1f23cfd99aeac3bf1a01c42be2bbd51c8d1211d2.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV15zW162Epk",
+      "platform": "bilibili",
+      "videoId": "BV15zW162Epk",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15zW162Epk&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 3309,
+        "likes": 207,
+        "comments": 103,
+        "favorites": 28,
+        "coins": 63,
+        "shares": 13,
+        "publishedAt": "2026-11-12",
+        "fetchedAt": "2026-12-01T23:54:30.403Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:33:35.859Z",
+      "publishedAt": "2026-11-12",
+      "coverColor": "#88d5d4",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "深渊之歌"
+      ]
+    },
+    {
+      "id": "a9bb1608",
+      "title": "贵安——愿你此生不必与罪责同行",
+      "client": "深渊之歌",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "此身生于骸骨，此名承于罪孽 何处才是妾身的埋骨之地",
+      "thumb": "https://i1.hdslb.com/bfs/archive/b4307298bd1ea9ccbff3d72ab4a1f13fca4e81e2.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV1VgWb6aE1S",
+      "platform": "bilibili",
+      "videoId": "BV1VgWb6aE1S",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1VgWb6aE1S&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 3041,
+        "likes": 234,
+        "comments": 58,
+        "favorites": 42,
+        "coins": 39,
+        "shares": 6,
+        "publishedAt": "2026-11-10",
+        "fetchedAt": "2026-12-01T23:54:30.401Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:33:11.706Z",
+      "publishedAt": "2026-11-10",
+      "coverColor": "#8890be",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "深渊之歌"
+      ]
+    },
+    {
+      "id": "a27d710d",
+      "title": "抬起头来，公主驾到了姆！",
+      "client": "深渊之歌",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "来自森林深处的史莱姆少女，草莓果冻般的粉红色，超可爱的说！",
+      "thumb": "https://i1.hdslb.com/bfs/archive/fc76f93f10e12d3058865ad395f1b663c07d2dd3.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV124446XEP5",
+      "platform": "bilibili",
+      "videoId": "BV124446XEP5",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV124446XEP5&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 3716,
+        "likes": 251,
+        "comments": 58,
+        "favorites": 63,
+        "coins": 49,
+        "shares": 18,
+        "publishedAt": "2026-11-06",
+        "fetchedAt": "2026-12-01T23:54:30.228Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:32:51.295Z",
+      "publishedAt": "2026-11-06",
+      "coverColor": "#f4b1d2",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "深渊之歌"
+      ]
+    },
+    {
+      "id": "f15b6aa9",
+      "title": "沉睡七百年 醒来还是顶级大佬",
+      "client": "深渊之歌",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "五星角色 洛莉安\n属性：地系\n职业：秘术\n称号：幽夜之影\n\n「这还是余第一次签下他人拟下的契约。余对你很感兴趣哦！」\n\n她在古堡深处沉睡了太久。再度睁眼时，旧日的辉煌已成传说，唯有魔法使的骄傲未曾褪色。\n世界正蹒跚复苏，新的秩序尚未成形。这位血族大君，或许才代表着真正的文明。",
+      "thumb": "https://i0.hdslb.com/bfs/archive/0eda2ff79f091916d1d06125884fa8b66ae10069.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV1ps4F6gEZH",
+      "platform": "bilibili",
+      "videoId": "BV1ps4F6gEZH",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ps4F6gEZH&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 2515,
+        "likes": 193,
+        "comments": 76,
+        "favorites": 27,
+        "coins": 46,
+        "shares": 10,
+        "publishedAt": "2026-11-02",
+        "fetchedAt": "2026-12-01T23:54:30.228Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:32:30.189Z",
+      "publishedAt": "2026-11-02",
+      "coverColor": "#4b536f",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "深渊之歌"
+      ]
+    },
+    {
+      "id": "bbf870fd",
+      "title": "【乐正绫原创曲】在光环尽头我们何去何从",
+      "client": "其他",
+      "categories": [
+        "术力口",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "#YC003《在光环尽头，我们何去何从》\n---\n演唱：乐正绫（Ace studio）\n作词・作曲・编曲・混音：红隼信使\n调教：苍梧\n曲绘：匙穆\n视频制作：齐藤乐乐",
+      "thumb": "https://i0.hdslb.com/bfs/archive/5dcae045c64e9ac33a3496b8d3275923b1569d3c.jpg",
+      "featured": false,
+      "published": true,
+      "category": "术力口",
+      "url": "https://www.bilibili.com/video/BV1owng65EQn",
+      "platform": "bilibili",
+      "videoId": "BV1owng65EQn",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1owng65EQn&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 8685,
+        "likes": 1201,
+        "comments": 164,
+        "favorites": 1076,
+        "coins": 529,
+        "shares": 76,
+        "publishedAt": "2026-11-01",
+        "fetchedAt": "2026-12-01T23:54:30.225Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:32:01.055Z",
+      "publishedAt": "2026-11-01",
+      "coverColor": "#6c8fba",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "a978bc67",
+      "title": "「雨爱」“🎵窗外的天气🎵”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "窗外的天气~\n\n原唱：杨丞琳\n翻唱：咩栗x呜米\n混音：蓝欣\n修对：葡萄\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/a0b17790ad6ff267b26add18238ac63f619a8c8f.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1dBxA6PEcw",
+      "platform": "bilibili",
+      "videoId": "BV1dBxA6PEcw",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dBxA6PEcw&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 263192,
+        "likes": 18886,
+        "comments": 735,
+        "favorites": 11223,
+        "coins": 8846,
+        "shares": 915,
+        "publishedAt": "2026-10-30",
+        "fetchedAt": "2026-12-01T23:54:30.223Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:31:22.033Z",
+      "publishedAt": "2026-10-30",
+      "coverColor": "#627498",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "4130b684",
+      "title": "「坏女孩」“迷人的笑脸吸引视线...”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "明明是为你才会改变，却回不到从前...\n\n原唱：徐良/小凌\n翻唱：咩栗x呜米\n混音：蓝欣\n修对：葡萄\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/e09e174d585a09a0c301012a25a3654545c09d8d.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1Dmnm6MEKT",
+      "platform": "bilibili",
+      "videoId": "BV1Dmnm6MEKT",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Dmnm6MEKT&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 429735,
+        "likes": 39414,
+        "comments": 623,
+        "favorites": 14664,
+        "coins": 7942,
+        "shares": 1052,
+        "publishedAt": "2026-10-23",
+        "fetchedAt": "2026-12-01T23:54:30.042Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:31:05.533Z",
+      "publishedAt": "2026-10-23",
+      "coverColor": "#914a49",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "630c8cd6",
+      "title": "放纵吧~狂欢吧~欢迎来到「即乐世界」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "往下划 哈哈 喜欢吗 点赞吧\n\n原唱：王子健\n翻唱：咩栗x呜米\n混音：小神小神神呐\n修对：葡萄\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/c33f662ac9254051a09c252f554e286f59320225.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1g6eD6mETA",
+      "platform": "bilibili",
+      "videoId": "BV1g6eD6mETA",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1g6eD6mETA&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 234403,
+        "likes": 22641,
+        "comments": 460,
+        "favorites": 15213,
+        "coins": 6656,
+        "shares": 504,
+        "publishedAt": "2026-09-19",
+        "fetchedAt": "2026-12-01T23:54:30.041Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:30:44.903Z",
+      "publishedAt": "2026-09-19",
+      "coverColor": "#a11b1e",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "79c594b4",
+      "title": "不再依赖姐姐算长大吗？「离开我的依赖」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "QAQ\n\n原唱：王艳薇\n翻唱：咩栗x呜米\n修对：葡萄\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/da39d22e5d04597e716f90cb82eb2e9968c1839a.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1jNtd6sEzs",
+      "platform": "bilibili",
+      "videoId": "BV1jNtd6sEzs",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jNtd6sEzs&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 195488,
+        "likes": 14196,
+        "comments": 432,
+        "favorites": 8673,
+        "coins": 6075,
+        "shares": 598,
+        "publishedAt": "2026-09-04",
+        "fetchedAt": "2026-12-01T23:54:30.041Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:30:14.107Z",
+      "publishedAt": "2026-09-04",
+      "coverColor": "#47576a",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "d208d189",
+      "title": "“爱你是我的秘密。”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "好的坏的 真的假的 虚的实的 那个你\n\n原唱：庄淇玟\n翻唱：咩栗x呜米\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/ae12b0c02c7cf9c014ab0463d021302101efa539.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1Xchw6uEim",
+      "platform": "bilibili",
+      "videoId": "BV1Xchw6uEim",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Xchw6uEim&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 256072,
+        "likes": 16844,
+        "comments": 644,
+        "favorites": 9858,
+        "coins": 7109,
+        "shares": 1016,
+        "publishedAt": "2026-08-28",
+        "fetchedAt": "2026-12-01T23:54:30.045Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:29:54.326Z",
+      "publishedAt": "2026-08-28",
+      "coverColor": "#677191",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "ad156e67",
+      "title": "从零开始手搓异世界冒险之旅",
+      "client": "深渊之歌",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "年轻的工匠坠落于神秘深渊Abyss，丢失了自己的记忆，与救下你的“小野猫”米托拉一起，踏上寻找彼此记忆之旅，顺便在异世界当一次救世主（没错，救世主又是你）。\n在这里，你可以自由冒险解锁地图，搭建自己的专属营地，烹饪异世界美食，孵化各式各样的魔物蛋，锻造星级武器，还可以邂逅许许多多不同种族的伙伴们，你们一起抵挡狂暴种魔物作乱，再踩着晨光往未知的区域奔跑。\n散落在深渊间的记忆碎片，正等您慢慢拼凑；\n沉眠在这片土地下的真相，也等待着您亲手揭开它的面纱。\n\n目前正在火热预约中，感谢您对《深渊之歌》的喜好与支持，你们的热爱就是我们的第一动力！\n请相信我们，我们会做得更好哒！\n期待在不久后的将来与各位工匠大人的正式见面！#深渊之歌#",
+      "thumb": "https://i2.hdslb.com/bfs/archive/cfcf84c56044ec95ac4a6611159687eba7047b0f.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV1jdjy6hEKr",
+      "platform": "bilibili",
+      "videoId": "BV1jdjy6hEKr",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jdjy6hEKr&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 4122,
+        "likes": 287,
+        "comments": 83,
+        "favorites": 39,
+        "coins": 65,
+        "shares": 8,
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-12-01T23:54:29.825Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:29:36.205Z",
+      "publishedAt": "2026-06-24",
+      "coverColor": "#a89173",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "深渊之歌"
+      ]
+    },
+    {
+      "id": "ef7cdc83",
+      "title": "浪花溅起——沙滩混战一触即发！",
+      "client": "牧羊人之心",
+      "categories": [
+        "游戏类",
+        "多图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "《牧羊人之心》夏日庆典即将在7月30日开启！\n\n* 炎炎夏日，人气魔物娘之夏日之星全新泳装上架！\n* 夏日无限大转轮上线，无限次数奖励全部打包带走！\n* 品库先抽后付启动，鉴定欧非的时刻到来！\n* 限时装扮等你来拿，更有往期泳装手办复刻！\n* 限时累充开启，超划算的版本礼包上架！",
+      "thumb": "https://i0.hdslb.com/bfs/archive/82b0bd2a0d080de4937c7bed871636b799a9c5ba.jpg",
+      "featured": false,
+      "published": true,
+      "category": "游戏类",
+      "url": "https://www.bilibili.com/video/BV1wp3y6xE56",
+      "platform": "bilibili",
+      "videoId": "BV1wp3y6xE56",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wp3y6xE56&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 9214,
+        "likes": 561,
+        "comments": 181,
+        "favorites": 46,
+        "coins": 178,
+        "shares": 40,
+        "publishedAt": "2026-07-29",
+        "fetchedAt": "2026-12-01T23:54:29.809Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:29:06.757Z",
+      "publishedAt": "2026-07-29",
+      "coverColor": "#81cad5",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "牧羊人之心"
+      ]
+    },
+    {
+      "id": "72bdcccd",
+      "title": "你我怎么两清...「甲乙丙丁」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "你我怎么两清 怎么忍心\n怎么做回甲乙丙丁\n\n原唱：李佳薇\n翻唱：咩栗x呜米\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/76684b11671a22bc94025fd1b505eada95d0fde7.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV11A346LEFr",
+      "platform": "bilibili",
+      "videoId": "BV11A346LEFr",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11A346LEFr&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 858284,
+        "likes": 38595,
+        "comments": 994,
+        "favorites": 25419,
+        "coins": 11405,
+        "shares": 1789,
+        "publishedAt": "2026-07-31",
+        "fetchedAt": "2026-12-01T23:54:29.795Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:28:41.241Z",
+      "publishedAt": "2026-07-31",
+      "coverColor": "#525a77",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "9987a27c",
+      "title": "【双女】“山有木兮木有枝，心悦君兮君不知”「怎叹」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "可是前世与你错过太多事？\n\n原唱：郑鱼\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/2890e3e59252c065f916d5243f60efc43b4e9f20.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1RdEe6qEEg",
+      "platform": "bilibili",
+      "videoId": "BV1RdEe6qEEg",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1RdEe6qEEg&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 522369,
+        "likes": 33943,
+        "comments": 1561,
+        "favorites": 24191,
+        "coins": 9438,
+        "shares": 1305,
+        "publishedAt": "2026-06-12",
+        "fetchedAt": "2026-12-01T23:54:29.788Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:28:10.610Z",
+      "publishedAt": "2026-06-12",
+      "coverColor": "#98aeaf",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "b16e7974",
+      "title": "【双女】“...求你别离开我”「海屿你」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：马也_Crabbit\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/df68f8ea1932478c73ea218638ed161ee9549b2e.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1LiEc6VEJq",
+      "platform": "bilibili",
+      "videoId": "BV1LiEc6VEJq",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LiEc6VEJq&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 547654,
+        "likes": 24771,
+        "comments": 753,
+        "favorites": 17173,
+        "coins": 9953,
+        "shares": 1291,
+        "publishedAt": "2026-06-05",
+        "fetchedAt": "2026-12-01T23:54:29.646Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:27:52.455Z",
+      "publishedAt": "2026-06-05",
+      "coverColor": "#56688b",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "55bc3a05",
+      "title": "【双女】“你总问在一起会不会感到厌倦”「熄灭」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：TC\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/9fa9fcaa7542525a26405d797d7525f4240cd557.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1Yk5965EDL",
+      "platform": "bilibili",
+      "videoId": "BV1Yk5965EDL",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Yk5965EDL&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 628208,
+        "likes": 29687,
+        "comments": 705,
+        "favorites": 21624,
+        "coins": 11009,
+        "shares": 1518,
+        "publishedAt": "2026-05-15",
+        "fetchedAt": "2026-12-01T23:54:29.625Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:27:35.163Z",
+      "publishedAt": "2026-05-15",
+      "coverColor": "#4b5f8a",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "36297f5f",
+      "title": "【双女】“腐烂的生命啊，它化作了飞鸟...”「告死鸟」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流",
+        "术力口"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "悠悠天边~\n\n本家：BV1Y2oNB1ESs\n翻唱：咩栗x呜米\n和声编制：Tachibana太太\n混音：小神小神神呐\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/0782f209ce074b5078de25362072ce952c5dfc3d.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1eU9aBEE6m",
+      "platform": "bilibili",
+      "videoId": "BV1eU9aBEE6m",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eU9aBEE6m&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 486866,
+        "likes": 24821,
+        "comments": 597,
+        "favorites": 15494,
+        "coins": 8786,
+        "shares": 1332,
+        "publishedAt": "2026-05-01",
+        "fetchedAt": "2026-12-01T23:54:29.605Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:27:11.575Z",
+      "publishedAt": "2026-05-01",
+      "coverColor": "#d2d8e2",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "73b7af63",
+      "title": "【双女】“我就当我的爱是罪~是东流水❤”「锁」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "锁住\n\n原唱：灼夭\n翻唱版本：张子墨\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ce78b1524d6e7c6626293bcba8247e261ae6a6db.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1vcdhBEECW",
+      "platform": "bilibili",
+      "videoId": "BV1vcdhBEECW",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vcdhBEECW&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 710098,
+        "likes": 48553,
+        "comments": 903,
+        "favorites": 28990,
+        "coins": 10032,
+        "shares": 1442,
+        "publishedAt": "2026-04-17",
+        "fetchedAt": "2026-12-01T23:54:29.593Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:26:53.407Z",
+      "publishedAt": "2026-04-17",
+      "coverColor": "#9e7c8d",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "75faa19a",
+      "title": "【双女】“可我看不清你也看不清自己。”「雾里」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "我在这关上了门就能创造动人旋律堵住他们的心。\n\n原唱：姚六一\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/fe3d38140a75f7ab3ffdc6732d81ea1763031979.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1vxDWBnE88",
+      "platform": "bilibili",
+      "videoId": "BV1vxDWBnE88",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vxDWBnE88&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 585243,
+        "likes": 29539,
+        "comments": 971,
+        "favorites": 20145,
+        "coins": 9807,
+        "shares": 1124,
+        "publishedAt": "2026-04-10",
+        "fetchedAt": "2026-12-01T23:54:29.407Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:26:31.168Z",
+      "publishedAt": "2026-04-10",
+      "coverColor": "#454b5a",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "c503d48a",
+      "title": "【双女】“从没想过我们也会分开”「如果爱忘了」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "如果爱忘了，就让她走吧\n\n原唱：戚薇\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/c76221f3df65bce56f0f381730e16e9c19dbba25.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1Qo9FBQEhs",
+      "platform": "bilibili",
+      "videoId": "BV1Qo9FBQEhs",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Qo9FBQEhs&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 433525,
+        "likes": 24198,
+        "comments": 646,
+        "favorites": 13840,
+        "coins": 8051,
+        "shares": 974,
+        "publishedAt": "2026-04-03",
+        "fetchedAt": "2026-12-01T23:54:29.420Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:26:10.264Z",
+      "publishedAt": "2026-04-03",
+      "coverColor": "#764e4e",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "4811ed2b",
+      "title": "【双女】“你呀你冻我心房...”「隔岸」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "在隔对岸等你。\n\n原唱：姚六一\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/0aa5b955e213c54acc352afb54b6cc616d464001.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1vZQ2BDEFQ",
+      "platform": "bilibili",
+      "videoId": "BV1vZQ2BDEFQ",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vZQ2BDEFQ&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 322448,
+        "likes": 16605,
+        "comments": 517,
+        "favorites": 9915,
+        "coins": 6458,
+        "shares": 691,
+        "publishedAt": "2026-03-27",
+        "fetchedAt": "2026-12-01T23:54:29.397Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:25:54.657Z",
+      "publishedAt": "2026-03-27",
+      "coverColor": "#c0bea4",
+      "colorFamily": "yellow",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "1c8f5f1a",
+      "title": "【双女】“若我将朝夕定义成爱，你是否介意”「听夜雨」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "若我将朝夕定义成爱，你是否介意\n\n原唱：礼越\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ffe22f5e1fa8da0799bbb03769322971bcba0577.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1xWwBzMEkx",
+      "platform": "bilibili",
+      "videoId": "BV1xWwBzMEkx",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xWwBzMEkx&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 348463,
+        "likes": 25670,
+        "comments": 1066,
+        "favorites": 15139,
+        "coins": 6751,
+        "shares": 651,
+        "publishedAt": "2026-03-20",
+        "fetchedAt": "2026-12-01T23:54:29.409Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:25:27.032Z",
+      "publishedAt": "2026-03-20",
+      "coverColor": "#a5bca1",
+      "colorFamily": "green",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "cb313790",
+      "title": "【双女】“虚伪的朋友比敌人更可怕。”「伪善者」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "可拆穿你多没意思、\n\n原唱：金渔\n翻唱：咩栗x呜米\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/c73bffd9fb0eaf3990ac68352605c324973abe27.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1pUckzCEM9",
+      "platform": "bilibili",
+      "videoId": "BV1pUckzCEM9",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1pUckzCEM9&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 681206,
+        "likes": 47364,
+        "comments": 650,
+        "favorites": 41242,
+        "coins": 9071,
+        "shares": 830,
+        "publishedAt": "2026-03-13",
+        "fetchedAt": "2026-12-01T23:54:29.194Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:25:06.060Z",
+      "publishedAt": "2026-03-13",
+      "coverColor": "#46384f",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "45031a1d",
+      "title": "【双女】“爱意救不了往下坠的人”「第三个吻痕」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：李思甜\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/6e2a7ca342e97a6cd5dfd872e3006fd89f6608ce.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1x8PCz4ENB",
+      "platform": "bilibili",
+      "videoId": "BV1x8PCz4ENB",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1x8PCz4ENB&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 1414657,
+        "likes": 108119,
+        "comments": 1070,
+        "favorites": 66823,
+        "coins": 17321,
+        "shares": 3090,
+        "publishedAt": "2026-03-06",
+        "fetchedAt": "2026-12-01T23:54:29.223Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:24:34.455Z",
+      "publishedAt": "2026-03-06",
+      "coverColor": "#a2507d",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "e20ccbb0",
+      "title": "【神印王座圣采儿】原创音乐EP—同人曲《Crystal》已上线 一起聆听欣赏吧",
+      "client": "其他",
+      "categories": [
+        "原创手书",
+        "同人/OC"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "圣采儿「EP •《Crystal》 」\n\n｛采儿首个EP视频，也是一次新的尝试，祝大家元宵节快乐｝\n\n第一次，当时并不相信有人能破开宿命无边黑暗，直到后来见证那柄水晶镰划破长夜  她勇敢而赤诚——那是圣采儿\n\n第二次，我相信有人能超越生死极限，因为第一次我已见过她于绝境中涅槃的模样；天生的强者， 让超越生死不再是虚妄的幻想——还是她\n\n第三次，现在我坚信这个世界上有超越寂灭的力量，当正片的序幕拉开，我看见她走向更广阔的远方，让天光落满征途——最终是圣采儿\n\n 策划：万万（weibo@猫猫死神厨 ）\n 稿主： 翎鹤铃 猫猫死神厨\n曲绘画师：酸辣北极贝 二右 落汤虾 人子Rz\n视频制作：齐藤\n出品: 圣采儿_sickle\n作词: 一芽三叶\n编曲:HARU、seen xiwen\n鼓: 杨俊轩\n贝斯:Libra\n录音工程师:ANNE\n录音棚:Alexander Theatre\n人声修音:OD 黑雨\n混音/母带: 黄李雨佳\n音乐监制:seen xiwen\n动画：@神印王座动画\n 作者：唐家三少",
+      "thumb": "https://i0.hdslb.com/bfs/archive/7557528a2b45dc63bb41382fd5086c23294b6ec0.jpg",
+      "featured": false,
+      "published": true,
+      "category": "原创手书",
+      "url": "https://www.bilibili.com/video/BV1WCARzpEcM",
+      "platform": "bilibili",
+      "videoId": "BV1WCARzpEcM",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WCARzpEcM&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 3803,
+        "likes": 450,
+        "comments": 10,
+        "favorites": 466,
+        "coins": 36,
+        "shares": 4,
+        "publishedAt": "2026-03-03",
+        "fetchedAt": "2026-12-01T23:54:29.181Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:24:10.883Z",
+      "publishedAt": "2026-03-03",
+      "coverColor": "#2f467b",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "f549c14a",
+      "title": "【神印王座圣采儿】原创同人曲《Crystal》已正式上线 采粉为爱发电自制 快来聆听采儿的坚韧美丽吧",
+      "client": "其他",
+      "categories": [
+        "一图流",
+        "同人/OC"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "采儿 •原创歌曲《Crystal》2026\n\n       {心若晶钻 质本无瑕 ;凝结璀璨 永不褪色}\n\n “你为何从不落泪 ？人们说，受尽炼狱黑暗之苦时如果没有哭泣，心脏便是铁石做的 是无悲无喜的人。”\n“世人见我不哭，便说我心冷如石， 他们不懂，我并非如此，只是将柔软炼成了力量，我以水晶为心，无坚不摧 有独属于我自己的光华，所以不向命运低头。 ”\n“倘若黑暗颠沛永无止境， 倘若有人想剥离你的一切  没有可以神明救你 ，你的意志会不会哪一天就动摇…”\n“ 我是采儿 我就是我自己的统治者和神明 ，只要我心潮不息，  我就仍然可以做到改变很多事情，前路便永远可期。”\n    \n       ——————《圣采儿•在黑暗中生长的水晶之心》 \n\n出品: 圣采儿_sickle\n演唱:eileen·marine\n音乐制作人:seen xiwen\n作曲:seen xiwen\n作词: 一芽三叶\n编曲:HARU、seen xiwen\n鼓: 杨俊轩\n贝斯:Libra\n录音工程师:ANNE\n录音棚:Alexander Theatre\n人声修音:OD 黑雨\n混音/母带: 黄李雨佳\n音乐监制:seen xiwen\n视频曲绘: 二右\n视频制作: 齐藤\n总策划:万万 （weibo猫猫死神厨）\n特别鸣谢：总策划 和参与企划的所有人\n\n如果要用一物形容采儿那必定是\"水晶\"。灵感源自原著的字字描绘\"晶莹剔透\"\"坚韧\"\"\"纯净至美\"\"水晶般\"\"意志力超乎常人\"\"她站在像一块耀眼的宝石\"...。动漫里的她，周身也缀满水晶元素，恰如其分地映出她纯净美丽刚强的灵魂。她在剧情里独自扛过无边黑暗，刺骨疼痛命悬一线等的炼狱磨难；在故事外也历经篡改删除断章取义，攻讦流言......宝石不会黯然失色 晶钻的棱角越磨砺折射的光就越璀璨",
+      "thumb": "https://i1.hdslb.com/bfs/archive/b604936e60548e3870a620e76b8b21467096592a.jpg",
+      "featured": false,
+      "published": true,
+      "category": "一图流",
+      "url": "https://www.bilibili.com/video/BV1JbZCBvE27",
+      "platform": "bilibili",
+      "videoId": "BV1JbZCBvE27",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JbZCBvE27&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 10146,
+        "likes": 1138,
+        "comments": 26,
+        "favorites": 1220,
+        "coins": 131,
+        "shares": 11,
+        "publishedAt": "2026-02-17",
+        "fetchedAt": "2026-12-01T23:54:29.178Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:23:36.459Z",
+      "publishedAt": "2026-02-17",
+      "coverColor": "#bce3e5",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "3eadf0dc",
+      "title": "【双女BE】“我要带着爱意恨你，逢人就美化你罪行”「怜悯」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：周深/张靓颖\n词曲：姜蔓\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/e0e846a05134afd799bb1bbad11a389753b3185c.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1FscqzREYS",
+      "platform": "bilibili",
+      "videoId": "BV1FscqzREYS",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FscqzREYS&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 734100,
+        "likes": 28276,
+        "comments": 725,
+        "favorites": 20431,
+        "coins": 8688,
+        "shares": 1633,
+        "publishedAt": "2026-02-14",
+        "fetchedAt": "2026-12-01T23:54:29.003Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:21:27.794Z",
+      "publishedAt": "2026-02-14",
+      "coverColor": "#6d7eaf",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "894763d0",
+      "title": "【双女】“你拜的是神还是你的欲望”「求神呐」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：柏鹿\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/418081304b03a224a274c1b02228bf6b71240f7a.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1uX6FBEEKV",
+      "platform": "bilibili",
+      "videoId": "BV1uX6FBEEKV",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uX6FBEEKV&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 2639406,
+        "likes": 186893,
+        "comments": 1262,
+        "favorites": 186696,
+        "coins": 32619,
+        "shares": 3373,
+        "publishedAt": "2026-01-30",
+        "fetchedAt": "2026-12-01T23:54:29.000Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:21:08.106Z",
+      "publishedAt": "2026-01-30",
+      "coverColor": "#346061",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "bca948ca",
+      "title": "【双女】“我明白梦中亲吻我的那个人是你...”「沉溺」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "为我吹干头发的你...\n\n原唱：邹沛沛\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/fbbdd04ea7a517286ce2e107eb7580fe9ae042d4.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1TSzWByE9c",
+      "platform": "bilibili",
+      "videoId": "BV1TSzWByE9c",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1TSzWByE9c&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 574828,
+        "likes": 40462,
+        "comments": 551,
+        "favorites": 30168,
+        "coins": 8475,
+        "shares": 1047,
+        "publishedAt": "2026-01-23",
+        "fetchedAt": "2026-12-01T23:54:28.997Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:20:48.440Z",
+      "publishedAt": "2026-01-23",
+      "coverColor": "#9f82c2",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "0c653767",
+      "title": "【双女】“打着挚友的名义，给我恋人般的关心”「梦臆」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "原唱：邹沛沛\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/aac6e0fff3e5bf796e562d3f2bc87aeba1e9f845.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1yckwBUETv",
+      "platform": "bilibili",
+      "videoId": "BV1yckwBUETv",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yckwBUETv&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 870588,
+        "likes": 54292,
+        "comments": 976,
+        "favorites": 43461,
+        "coins": 10003,
+        "shares": 1744,
+        "publishedAt": "2026-01-16",
+        "fetchedAt": "2026-12-01T23:54:28.999Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:20:24.187Z",
+      "publishedAt": "2026-01-16",
+      "coverColor": "#617398",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "199df7b4",
+      "title": "【双女】“我不爱无聊人间，只偏爱你眉眼。”「昨夜风今宵月」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "如果你也有时间，陪我把这人间风景都看遍、\n\n原唱：庄淇玟29\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/fd65ccc9e3595effafc8964b525c4a681901b114.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1FprwBrE1Q",
+      "platform": "bilibili",
+      "videoId": "BV1FprwBrE1Q",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FprwBrE1Q&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 707076,
+        "likes": 61189,
+        "comments": 565,
+        "favorites": 46962,
+        "coins": 10346,
+        "shares": 1051,
+        "publishedAt": "2026-01-09",
+        "fetchedAt": "2026-12-01T23:54:28.713Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:20:01.614Z",
+      "publishedAt": "2026-01-09",
+      "coverColor": "#c1926a",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "3c99cba3",
+      "title": "“虚拟主播有什么好看的？”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "演唱会VJ"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "《V/无我之我》\nMeUmy五周年线下live命运交响诗EP\n\n=第五年\n=虚拟\n\n决定我们自身的不是过去的经历，而是我们自己赋予经历的意义。\n谢谢每个你。",
+      "thumb": "https://i0.hdslb.com/bfs/archive/9922d63627a10bfcc9f77d9f885aa98947f8c41c.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1DapgzDEKo",
+      "platform": "bilibili",
+      "videoId": "BV1DapgzDEKo",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1DapgzDEKo&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 248142,
+        "likes": 16666,
+        "comments": 588,
+        "favorites": 6712,
+        "coins": 4556,
+        "shares": 628,
+        "publishedAt": "2025-09-13",
+        "fetchedAt": "2026-12-01T23:54:31.487Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:41:18.970Z",
+      "publishedAt": "2025-09-13",
+      "coverColor": "#0d0d0d",
+      "colorFamily": "neutral",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "2e7adc0b",
+      "title": "【MeUmy线下Live】可摄影部分",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "演唱会VJ"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "来自2025年7月12日19点场线下live直播\n花了很长时间做的，希望各位老师能多多支持！\n好耶！给我们的小狼和小羊点个关注吧！\n呜米主页：https://space.bilibili.com/617459493\n呜米直播间：https://live.bilibili.com/22384516\n咩栗主页：https://space.bilibili.com/745493\n咩栗直播间：https://live.bilibili.com/8792912\n微博＠呜米嗷呜\n微博＠电击咩阿栗\n网易云＠呜米\n网易云＠咩栗",
+      "thumb": "https://i0.hdslb.com/bfs/archive/113244e1583a6962b4e4d2b596e3772f73af7df2.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1eUu6z5E63",
+      "platform": "bilibili",
+      "videoId": "BV1eUu6z5E63",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eUu6z5E63&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 16610,
+        "likes": 623,
+        "comments": 65,
+        "favorites": 515,
+        "coins": 146,
+        "shares": 82,
+        "publishedAt": "2025-07-14",
+        "fetchedAt": "2026-12-01T23:54:31.280Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:40:57.270Z",
+      "publishedAt": "2025-07-14",
+      "coverColor": "#764544",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "fb8f4f0a",
+      "title": "弱虫だって【线下LIVE特别版】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书",
+        "演唱会VJ"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "2021年8月2日，MEUMY第一首原创曲，《弱虫だって》正式发布。\n——请不要忘记那个夏天的回忆\n\n原曲：BV1k64y1W7Fq\n绘画：双响\n视频：齐藤樂樂\n\n其他歌曲移步合集\n二创活动：https://b23.tv/6Hhae0r\n二创文件：MEUMY百日翻唱\n链接: https://pan.baidu.com/s/1o4oo1Fx6-c0xHxhvpZFzPQ?pwd=MEUM 提取码: MEUM",
+      "thumb": "https://i1.hdslb.com/bfs/archive/91fa7339501a44fbbc24cdc644e75fd2aff2a2e4.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1WChtz1EMz",
+      "platform": "bilibili",
+      "videoId": "BV1WChtz1EMz",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WChtz1EMz&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 86065,
+        "likes": 9818,
+        "comments": 608,
+        "favorites": 3445,
+        "coins": 4176,
+        "shares": 496,
+        "publishedAt": "2025-08-02",
+        "fetchedAt": "2026-12-01T23:54:30.852Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:38:03.695Z",
+      "publishedAt": "2025-08-02",
+      "coverColor": "#d3c9bc",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "cc37385f",
+      "title": "“你成为你想成为的大人了吗？”",
+      "client": "呜米",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "努力未曾让你失望吧\n多远多疯多痛，都有你等我\n对吗\n\n原唱：尤长靖\n翻唱：呜米\n混音+和声编写：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/23d9d59e15a4a3fd550ff109ad08afc1c38e2778.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1ayjmz1EeS",
+      "platform": "bilibili",
+      "videoId": "BV1ayjmz1EeS",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ayjmz1EeS&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 294974,
+        "likes": 20282,
+        "comments": 1890,
+        "favorites": 7431,
+        "coins": 8104,
+        "shares": 1052,
+        "publishedAt": "2025-05-27",
+        "fetchedAt": "2026-12-01T23:54:30.829Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:37:45.488Z",
+      "publishedAt": "2025-05-27",
+      "coverColor": "#fbf071",
+      "colorFamily": "yellow",
+      "clientKeys": [
+        "呜米"
+      ]
+    },
+    {
+      "id": "009f31a3",
+      "title": "“我只付了一瓶的钱，你干嘛给我两瓶呢”",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "出处：BV1Zv4y1a7q2\n绘画：双响\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/5aba0546cdba88c3f508219eeb776fc1074ff515.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1aAfNYpEju",
+      "platform": "bilibili",
+      "videoId": "BV1aAfNYpEju",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aAfNYpEju&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 151908,
+        "likes": 16055,
+        "comments": 329,
+        "favorites": 2247,
+        "coins": 1802,
+        "shares": 258,
+        "publishedAt": "2025-04-02",
+        "fetchedAt": "2026-12-01T23:54:30.804Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:37:17.081Z",
+      "publishedAt": "2025-04-02",
+      "coverColor": "#e2c3cd",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "469d866a",
+      "title": "【双女BE】“爱和谋杀都只需要亲密接触”「恋人」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "念白出处：《自深深处》-王尔德\n\n原唱：李荣浩\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/dd6ced436975466bef1f337ac3c8d833c9873405.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1aABQBdENh",
+      "platform": "bilibili",
+      "videoId": "BV1aABQBdENh",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aABQBdENh&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 720011,
+        "likes": 43582,
+        "comments": 683,
+        "favorites": 29886,
+        "coins": 10625,
+        "shares": 2109,
+        "publishedAt": "2025-12-26",
+        "fetchedAt": "2026-12-01T23:54:28.716Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:19:42.164Z",
+      "publishedAt": "2025-12-26",
+      "coverColor": "#3c4974",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "e8a16aa3",
+      "title": "【双女】“终于忘记你的时候，你出现在我的梦里”「浴室」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "原唱：deca joins\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ef293b0cd23bad73e8ca03d066ce679e7d9ba2d5.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1zMqWBREUa",
+      "platform": "bilibili",
+      "videoId": "BV1zMqWBREUa",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zMqWBREUa&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 814743,
+        "likes": 71771,
+        "comments": 789,
+        "favorites": 47673,
+        "coins": 10526,
+        "shares": 1677,
+        "publishedAt": "2025-12-19",
+        "fetchedAt": "2026-12-01T23:54:28.712Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:19:14.917Z",
+      "publishedAt": "2025-12-19",
+      "coverColor": "#6e7b93",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "bf9fd696",
+      "title": "【双女】“做永久的朋友，不做片刻的爱人”「悬溺x空心」",
+      "client": "其他",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "原唱：葛东琪/光泽\n翻唱：呜米x咩栗\n混音+和声：Tachibana太太\n曲绘：双响\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/96e48f7beb09bbe3a399c53948f9779473879b9f.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1yzmgBpEQh",
+      "platform": "bilibili",
+      "videoId": "BV1yzmgBpEQh",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yzmgBpEQh&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 936991,
+        "likes": 60143,
+        "comments": 1066,
+        "favorites": 38513,
+        "coins": 12638,
+        "shares": 2370,
+        "publishedAt": "2025-12-12",
+        "fetchedAt": "2026-12-01T23:54:28.715Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:18:53.507Z",
+      "publishedAt": "2025-12-12",
+      "coverColor": "#737d9e",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "7849044c",
+      "title": "【双女】“靠近我...意味着踏入我的领地。”「最渣女主角」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "但我给你的安全距离本就是种邀请。\n\n原唱：\n《最渣男主角》Shooter / 404 RAPPER \n《bad guy》Billie\n翻唱：梧弥（呜米）x梅礼（咩栗）\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/ef2f4b76be4322a41f9f0003de45a1305dcc3f5c.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1p72vBSEvL",
+      "platform": "bilibili",
+      "videoId": "BV1p72vBSEvL",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p72vBSEvL&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 601674,
+        "likes": 43448,
+        "comments": 690,
+        "favorites": 20970,
+        "coins": 10328,
+        "shares": 1968,
+        "publishedAt": "2025-12-05",
+        "fetchedAt": "2026-12-01T23:54:28.476Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:18:25.639Z",
+      "publishedAt": "2025-12-05",
+      "coverColor": "#b8a391",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "6949696b",
+      "title": "【双女】“我的理智正在为你叛变”「神魂颠倒」",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "原唱：邓典\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/56beca2bc5f69dcdc33123d6ed30f5537255721a.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1zpSMBVEp9",
+      "platform": "bilibili",
+      "videoId": "BV1zpSMBVEp9",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zpSMBVEp9&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 1046770,
+        "likes": 83656,
+        "comments": 798,
+        "favorites": 66408,
+        "coins": 13384,
+        "shares": 1638,
+        "publishedAt": "2025-11-28",
+        "fetchedAt": "2026-12-01T23:54:28.479Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:18:03.394Z",
+      "publishedAt": "2025-11-28",
+      "coverColor": "#9363b1",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "1b3db773",
+      "title": "【双女】“就给我炙热的吻，瞄准我柔软的唇”「午夜恰恰」",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "邓典/刘至佳 - 午夜恰恰\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/84c4dbe66664e4587cb322daf08b4d7fb828bbbb.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1qjCMBdELH",
+      "platform": "bilibili",
+      "videoId": "BV1qjCMBdELH",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qjCMBdELH&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:08:31.564Z",
+      "stats": {
+        "views": 671817,
+        "likes": 47493,
+        "comments": 713,
+        "favorites": 32796,
+        "coins": 8506,
+        "shares": 1216,
+        "publishedAt": "2025-11-14",
+        "fetchedAt": "2026-12-01T23:54:28.472Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2025-11-14",
+      "coverColor": "#bc80a3",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "f217dbbc",
+      "title": "就将「死别」当成我们的结局吧【双女声】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "さよなら夏、君との思い出\n再见了夏天，和你一起的回忆\n\n本家：BV1oC411572T\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/84cb1b4cab28522752ba47abfc5c2e9c0bf0a037.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV13DxEzHELU",
+      "platform": "bilibili",
+      "videoId": "BV13DxEzHELU",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13DxEzHELU&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:04:50.880Z",
+      "stats": {
+        "views": 570156,
+        "likes": 35405,
+        "comments": 595,
+        "favorites": 22941,
+        "coins": 8318,
+        "shares": 1399,
+        "publishedAt": "2025-10-07",
+        "fetchedAt": "2026-12-01T23:54:28.474Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流",
+        "术力口"
+      ],
+      "publishedAt": "2025-10-07",
+      "coverColor": "#133a51",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "8c0e8469",
+      "title": "我早知越是爱你...中毒便越深......|《Spiral》【小食Taberu】",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "你也为我着迷吧？一起陷入爱意的螺旋~\n\nSTAFF：\n原唱：Spiral —— 明透\n翻唱：小食Taberu（我）\n曲绘：@夜璃三三  \nPV：@齐藤樂樂  \n混音：@AusarK  \n封面：@时洐xing",
+      "thumb": "https://i0.hdslb.com/bfs/archive/eb67ea758c98e2989aed9bb8f50fcb7c1dcdf2fc.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1RKJ6zuEZs",
+      "platform": "bilibili",
+      "videoId": "BV1RKJ6zuEZs",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1RKJ6zuEZs&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:04:24.102Z",
+      "stats": {
+        "views": 2716,
+        "likes": 259,
+        "comments": 32,
+        "favorites": 77,
+        "coins": 94,
+        "shares": 13,
+        "publishedAt": "2025-05-22",
+        "fetchedAt": "2026-12-01T23:54:28.192Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2025-05-22",
+      "coverColor": "#d8a19e",
+      "colorFamily": "red",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "74e82992",
+      "title": "“神呐神呐，掉下来吧~”《双女声翻唱/弄舌》",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "神呐神呐，听不到吗？\n\n原唱：王子健BV1JC9UYjEGW\n翻唱：呜米x咩栗\n混音：Tachibana太太\n曲绘：双响人\n视频：齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/9b403335aeb6e5b26ee79ed0cd330f56384c5a44.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1LodKYsEgD",
+      "platform": "bilibili",
+      "videoId": "BV1LodKYsEgD",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LodKYsEgD&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:03:08.521Z",
+      "stats": {
+        "views": 1855841,
+        "likes": 72021,
+        "comments": 905,
+        "favorites": 77772,
+        "coins": 23912,
+        "shares": 4143,
+        "publishedAt": "2025-04-10",
+        "fetchedAt": "2026-12-01T23:54:28.206Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2025-04-10",
+      "coverColor": "#8a4c55",
+      "colorFamily": "red",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "d73b0e8c",
+      "title": "【国风原创】“此间春色与你共度才最好”【闹春宵】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2025,
+      "role": "",
+      "tags": [],
+      "description": "此间春色与你共度才最好\n\n演唱：咩栗/呜米\n作曲/编曲：闹闹丶\n作词：纪远\n混音：Tachibana太太 \n曲绘：シマシマ\n视频：齐藤楽楽\n封面：青璃\n\n制作出品： @VirtualUnion",
+      "thumb": "https://i2.hdslb.com/bfs/archive/8bba6943d8981f21287e2118f0646b1c9ac39f38.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1n6NzemEGB",
+      "platform": "bilibili",
+      "videoId": "BV1n6NzemEGB",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1n6NzemEGB&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:02:47.862Z",
+      "stats": {
+        "views": 109406,
+        "likes": 11286,
+        "comments": 496,
+        "favorites": 4849,
+        "coins": 5940,
+        "shares": 366,
+        "publishedAt": "2025-02-12",
+        "fetchedAt": "2026-12-01T23:54:28.179Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2025-02-12",
+      "coverColor": "#ce926e",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "593f7e39",
+      "title": "去成为谁都不如去成为自己，别怕【原创手书付】",
+      "client": "呜米",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "请你不要像我\n如果你不想说话，那就别说\n别听，别看，别怕\n\n原唱：尤长靖\n翻唱：呜米\n曲绘@duanン \n混音@Tachibana太太 \n视频@齐藤樂樂 \n感谢各位大爹们，呜米有你们了不起",
+      "thumb": "https://i0.hdslb.com/bfs/archive/1d44edbcd67a83fcaebbcc630bdf04fe5ec9f022.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV12T421i7pX",
+      "platform": "bilibili",
+      "videoId": "BV12T421i7pX",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12T421i7pX&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 298491,
+        "likes": 11933,
+        "comments": 889,
+        "favorites": 6481,
+        "coins": 8160,
+        "shares": 971,
+        "publishedAt": "2024-05-28",
+        "fetchedAt": "2026-12-01T23:54:30.662Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:36:35.179Z",
+      "publishedAt": "2024-05-28",
+      "coverColor": "#6c6c6c",
+      "colorFamily": "neutral",
+      "clientKeys": [
+        "呜米"
+      ]
+    },
+    {
+      "id": "13abd4db",
+      "title": "【生日翻唱】我会成为你的《NO.1》！【咩栗】",
+      "client": "咩栗",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "点开视频的朋友你好，我是咩栗。\n \n今年是我作为虚拟主播活动的第四个年头，同时，今天是我在B站与各位观众共度的第四个生日。\n \n记得曾经写过的信吗？过去两年你们有发自内心地感受自由吗？\n \n我一直是个一头热但热不过三分钟的人，四年间也偷偷闪过无数次放弃的念头。\n \n但和大家一起前进的日子里，我感受到了坚持的意义，拧巴又充实地走到了今天。\n \n其实还不坏！\n \n在虚拟和真实间，我们都小心翼翼地寻求着平衡，我忧虑过多的表达和真实的想法其实并不被人所接纳，维护着希望被他人所认知的样子，于是这样的我被拆分成了两半：\n \n想要被看到，又害怕被看到。\n \n在和各位交流的过程中，我才慢慢地意识到，这个看似割裂的状态也是咩栗真实无可替代的一部分，可能复杂，纠结，不够坦率，但仍呼之欲出。\n \n理想和现实总是相差甚远，想过要成为人群中的第一，什么都想要得到。\n \n但或许我们早就在不知道的时候偷偷地成为某个人心中的第一了。\n \n抱着这样的心情唱了这首歌。\n \n谢谢你陪我过生日！祝你新年咩栗！\n\n原唱：honeyworks\n翻唱：咩栗\n混音：Tachibana太太\n描改：OLD西米露\nPV：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/2484a5e2e0866b779c9b498401401a8aea791d68.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1R2421F7Xj",
+      "platform": "bilibili",
+      "videoId": "BV1R2421F7Xj",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1R2421F7Xj&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 165138,
+        "likes": 15278,
+        "comments": 1625,
+        "favorites": 5908,
+        "coins": 10528,
+        "shares": 621,
+        "publishedAt": "2024-02-22",
+        "fetchedAt": "2026-12-01T23:54:30.636Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:36:12.611Z",
+      "publishedAt": "2024-02-22",
+      "coverColor": "#f5d0ad",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "咩栗"
+      ]
+    },
+    {
+      "id": "21bb5141",
+      "title": "不甜不要钱的“和我一起去「未来旅行」”吧！✨",
+      "client": "咩栗",
+      "category": "虚拟主播",
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "Special thx：芥草菌\n\n演唱：咩栗\n原唱：纳豆nado/新乐尘符\nPV：齐藤樂樂\n动效：珂萝卡\n混音：Tachibana太太\n画师：OKANE工作室、DZ_ruiz",
+      "thumb": "https://i0.hdslb.com/bfs/archive/6901b7d93ecd0d87d9e28b002cc6fb71472222e9.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1mNSuYNEjz",
+      "platform": "bilibili",
+      "videoId": "BV1mNSuYNEjz",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mNSuYNEjz&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:02:19.499Z",
+      "stats": {
+        "views": 228905,
+        "likes": 16796,
+        "comments": 317,
+        "favorites": 12228,
+        "coins": 6093,
+        "shares": 546,
+        "publishedAt": "2024-11-22",
+        "fetchedAt": "2026-12-01T23:54:28.189Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2024-11-22",
+      "coverColor": "#b6d0e7",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "咩栗"
+      ]
+    },
+    {
+      "id": "7ba0ffa7",
+      "title": "世界兵荒马乱，而你是我无与伦比的美丽【四周年/粉丝合唱】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "你有我们的草原！\n\n原唱：苏打绿\n翻唱：呜米x咩栗x小米花\n混音：Tachibana太太\n曲绘：シマシマ\n视频：齐藤楽楽\n封面：青璃",
+      "thumb": "https://i1.hdslb.com/bfs/archive/75428b1d539bbca60e749b87763b4749e078f611.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1512hYiEqX",
+      "platform": "bilibili",
+      "videoId": "BV1512hYiEqX",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1512hYiEqX&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:01:52.603Z",
+      "stats": {
+        "views": 131315,
+        "likes": 8816,
+        "comments": 402,
+        "favorites": 4185,
+        "coins": 5270,
+        "shares": 360,
+        "publishedAt": "2024-10-13",
+        "fetchedAt": "2026-12-01T23:54:28.010Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2024-10-13",
+      "coverColor": "#93d5e2",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "9ce2c5a5",
+      "title": "【原创曲】后夜祭【咩栗x呜米】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2024,
+      "role": "PV动画",
+      "tags": [],
+      "description": "欢迎来到我们的派对！\n\n演唱：咩栗/呜米\n混音：Tachibana太太 \n曲绘：双响人\nPV：齐藤楽楽\n\n制作出品：﻿﻿@VirtualUnion",
+      "thumb": "https://i2.hdslb.com/bfs/archive/7e76f8efaed05eb6a101b86676c1e5c12933b2b0.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1UV45eyEGT",
+      "platform": "bilibili",
+      "videoId": "BV1UV45eyEGT",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UV45eyEGT&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:01:25.665Z",
+      "stats": {
+        "views": 311189,
+        "likes": 13808,
+        "comments": 580,
+        "favorites": 8073,
+        "coins": 8174,
+        "shares": 779,
+        "publishedAt": "2024-10-03",
+        "fetchedAt": "2026-12-01T23:54:28.003Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2024-10-03",
+      "coverColor": "#9074ae",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "690e24cb",
+      "title": "“我明明那么喜欢你…可你好像对我不感兴趣！”｜十年前的AKB偶像金曲-恋爱幸运曲奇",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "早在喜欢上AKB之前就喜欢上了这首《恋爱幸运曲奇》～这之后撒西的故事又深深地打动了我……\n所以无论如何都想唱一唱这首曲奇！尽管感觉还不是很擅长这样可爱风格的歌，但包括男声的和声也都全力去唱了！歌词也很棒～所以特意做了双语歌词，请听着它来变得更加阳光吧！\n希望你喜欢！\n\nSTAFF表：\n翻唱：我（小食Taberu）\n曲绘：@猫冶不吃肉 \nhttps://b23.tv/ybQ5w4w\n（视频里标错了老师的名字真的十分抱歉！（猫治→猫冶）！\n悄悄：小食（yi）不是丈育呜哇哇…！）\nPV：@齐藤樂樂 \n https://b23.tv/SbwNosA\n混音：@Mio杏仁 \n https://b23.tv/J93LHdU",
+      "thumb": "https://i0.hdslb.com/bfs/archive/92453ed106a0f1ccc3b58aba404eaea6e520c946.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV19S411A7Ym",
+      "platform": "bilibili",
+      "videoId": "BV19S411A7Ym",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19S411A7Ym&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T21:00:48.267Z",
+      "stats": {
+        "views": 7458,
+        "likes": 717,
+        "comments": 20,
+        "favorites": 176,
+        "coins": 110,
+        "shares": 8,
+        "publishedAt": "2024-07-11",
+        "fetchedAt": "2026-12-01T23:54:27.999Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2024-07-11",
+      "coverColor": "#ecbba1",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "3b1cfedb",
+      "title": "【新v】绝美高音，人力摩斯电码｜天狼星的心脏 - 异世界情绪 covered by 小食Taberu",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "翻唱了非常喜欢的人唱的非常喜欢的歌！\n亲自去录歌的时候发现了之前从没有注意到的点：摩斯电码的内容虽然是重复的2编\"I love you\"，唱法却不是完全一样的。长的摩斯电码唱出来像ず（zu），短的像と（to）。而这一段摩斯电码被唱出来的时候总是从zu开始，以to结束，连起来就是ずっと（意为一直）。于是这段密码的意思就变成了一直一直…一直爱你。\n\nSTAFF表：\n演唱：我\n混音：迷音商店（凌雪）\nhttps://b23.tv/ONWbpxt\n曲绘：-桃泽-\nPV：齐藤樂樂\nhttps://b23.tv/wXEeQO0\n\n和声参考：\nhttps://b23.tv/MObqbga\n感谢雾绮梨老师让我参考这么好汀的和声！",
+      "thumb": "https://i1.hdslb.com/bfs/archive/2ac5807a9e117156366c59bbf823637192438ef3.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1gTaieoEpM",
+      "platform": "bilibili",
+      "videoId": "BV1gTaieoEpM",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1gTaieoEpM&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:59:53.094Z",
+      "stats": {
+        "views": 4777,
+        "likes": 343,
+        "comments": 51,
+        "favorites": 127,
+        "coins": 180,
+        "shares": 20,
+        "publishedAt": "2024-07-09",
+        "fetchedAt": "2026-12-01T23:54:28.008Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2024-07-09",
+      "coverColor": "#b19fc5",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "d0d0deeb",
+      "title": "【長山コミ】ドロセラ・トラップ【UTAU COVER+UST配布】",
+      "client": "其他",
+      "category": "术力口",
+      "year": 2024,
+      "role": "",
+      "tags": [],
+      "description": "本家：ないきすと!\nhttps://www.youtube.com/watch?v=c0xuSy9j5yE\n歌：長山コミ\nUST：零君\n調·MIX：肺葉\n絵：白金\n動畫：齐藤樂樂\n\n哦呵呵呵就这个砂仁爽！！听得爽看得爽！！\n----------------------\nUST DL：https://bowlroll.net/file/315250\n音源下载：https://bowlroll.net/file/314801",
+      "thumb": "https://i0.hdslb.com/bfs/archive/b00c1bcb58301a94b9323330acac83d32ee81cdd.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1jF4m1T7fn",
+      "platform": "bilibili",
+      "videoId": "BV1jF4m1T7fn",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jF4m1T7fn&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:59:25.590Z",
+      "stats": {
+        "views": 800,
+        "likes": 34,
+        "comments": 23,
+        "favorites": 24,
+        "coins": 34,
+        "shares": 5,
+        "publishedAt": "2024-04-06",
+        "fetchedAt": "2026-12-01T23:54:27.819Z"
+      },
+      "categories": [
+        "术力口",
+        "一图流",
+        "同人/OC"
+      ],
+      "publishedAt": "2024-04-06",
+      "coverColor": "#73889e",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "d8cd40f4",
+      "title": "「最后的谎言是我不再喜欢你 」- 藍悼花【原创手书】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "「君を失って良かった」と苦し紛れの嘘を。\n“失去你真是太好了” 这种苦涩的谎言\n\n翻唱@呜米  @咩栗  \n曲绘@duanン  \n混音@Tachibana太太  \n映画@齐藤樂樂  \n\n本家\nfeat. Lucia ver sm40532862\nfeat. 初音 ver sm40593863\nMusic：酔シグレ\n\n念白出处：憂い桜\n弱虫だって BV1k64y1W7Fq",
+      "thumb": "https://i0.hdslb.com/bfs/archive/2a8b07fecb4b112f2ddec064b285538a2533a62d.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1og4y1F7tD",
+      "platform": "bilibili",
+      "videoId": "BV1og4y1F7tD",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1og4y1F7tD&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 802053,
+        "likes": 46904,
+        "comments": 2181,
+        "favorites": 29449,
+        "coins": 31630,
+        "shares": 5989,
+        "publishedAt": "2023-05-20",
+        "fetchedAt": "2026-12-01T23:54:30.663Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:35:53.397Z",
+      "publishedAt": "2023-05-20",
+      "coverColor": "#9a9ec3",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "a2e59399",
+      "title": "一起沉溺于虚幻的欢愉 | 仅限一夜的美梦『身売り』原创pv付",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "原曲：ロス - 身売り\n混音：酸奶茉\n从开放翻唱权限以后拖了大半年才录出来的歌tt太难录了555\n非常非常喜欢 约了曲绘pv 也算为爱发电和挑战自己了！\n麻烦老爷们三连啦~阿里嘎多",
+      "thumb": "https://i2.hdslb.com/bfs/archive/713a16f8c9ee3860ceca72f24bfa9adca37745e4.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1va4y1977p",
+      "platform": "bilibili",
+      "videoId": "BV1va4y1977p",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1va4y1977p&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:57:12.072Z",
+      "stats": {
+        "views": 2357,
+        "likes": 190,
+        "comments": 34,
+        "favorites": 108,
+        "coins": 113,
+        "shares": 9,
+        "publishedAt": "2023-12-09",
+        "fetchedAt": "2026-12-01T23:54:27.819Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-12-09",
+      "coverColor": "#ca9875",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "f7b60fe3",
+      "title": "甜姐和酷狗的💕危险派对💕【双女声】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "原唱：王以太/刘至佳\n翻唱：咩栗/呜米\n混音：Tachibana太太\n曲绘：双响人\nPV：齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/873a7e6031ddd3a50ef3bc3caf55e2277096d8f3.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV16Q4y147WE",
+      "platform": "bilibili",
+      "videoId": "BV16Q4y147WE",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV16Q4y147WE&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:56:29.911Z",
+      "stats": {
+        "views": 605227,
+        "likes": 30867,
+        "comments": 706,
+        "favorites": 17807,
+        "coins": 14177,
+        "shares": 1657,
+        "publishedAt": "2023-11-25",
+        "fetchedAt": "2026-12-01T23:54:27.822Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-11-25",
+      "coverColor": "#617dbc",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "d78c7ebb",
+      "title": "“如果再看你一眼”素颜【双女声】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "原唱： 许嵩 / 何曼婷\n翻唱@呜米  @咩栗  \n混音@Tachibana太太  \n插图@Payumi \n视频@齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/7fc99478b51c00004ec16d2d133add31f8a14835.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1b94y1n7qe",
+      "platform": "bilibili",
+      "videoId": "BV1b94y1n7qe",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1b94y1n7qe&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:55:13.398Z",
+      "stats": {
+        "views": 735329,
+        "likes": 29976,
+        "comments": 803,
+        "favorites": 16491,
+        "coins": 14705,
+        "shares": 1684,
+        "publishedAt": "2023-11-18",
+        "fetchedAt": "2026-12-01T23:54:27.825Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-11-18",
+      "coverColor": "#ab886e",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "0dc38718",
+      "title": "心愿便利贴（双女声）",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "原唱：元若蓝、吴忠明\n翻唱：呜米x咩栗\n混音：@Tachibana太太  \n曲绘：KILLOW\n视频：@齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/dd5fc3649f1a785bdf6c85a3b3a176b51309718b.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1hj41147HN",
+      "platform": "bilibili",
+      "videoId": "BV1hj41147HN",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hj41147HN&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:54:49.535Z",
+      "stats": {
+        "views": 395661,
+        "likes": 19325,
+        "comments": 737,
+        "favorites": 9055,
+        "coins": 10044,
+        "shares": 1136,
+        "publishedAt": "2023-10-05",
+        "fetchedAt": "2026-12-01T23:54:27.629Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-10-05",
+      "coverColor": "#a3cdf9",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "bcec5e51",
+      "title": "《向云端》如果你很难过,不如听听这首歌【鹿喑kana/呜米/咩栗】",
+      "client": "咩栗 / 呜米",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "别再辗转反侧，\n等会儿阳光会照在你的旁边。\n\n原唱：黄绮珊、海洋Bo\n翻唱：@咩栗  @呜米  \nRap：@鹿喑kana  \t\n混音：@Tachibana太太  \nPV：@齐藤樂樂  \n曲绘：シマシマ\nQ版曲绘：手手好吃\n20曲绘：奚yuan",
+      "thumb": "https://i2.hdslb.com/bfs/archive/a1ee0ddbd307bdd68f9cc3ca8db85fd09ba10f98.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1Z8411y7MK",
+      "platform": "bilibili",
+      "videoId": "BV1Z8411y7MK",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Z8411y7MK&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:54:26.069Z",
+      "stats": {
+        "views": 514137,
+        "likes": 36553,
+        "comments": 1169,
+        "favorites": 14597,
+        "coins": 13524,
+        "shares": 2031,
+        "publishedAt": "2023-09-25",
+        "fetchedAt": "2026-12-01T23:54:27.631Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2023-09-25",
+      "coverColor": "#295063",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "咩栗",
+        "呜米"
+      ]
+    },
+    {
+      "id": "a209f282",
+      "title": "听一次就会爱上！火辣男声翻唱性感神曲《Whisper》",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "原唱：Whisper-Able Heart\n作词：John Brandon Paciolla\n作曲：John Brandon Paciolla\n翻唱：希欧Theo\n混音：正直团\n曲绘：齐藤乐乐\n\n\n终于等到了新衣了！立马就翻唱了这首很性感的歌，谁说我不会唱小黄歌（真的很努力了谢谢，虽然有些地方还是感觉很正直哈哈哈哈）！！之前看到Vata老师的编舞真的是帅炸我一脸，然后就对这首歌无法自拔哈哈哈。没看过编舞视频的都给我去看！",
+      "thumb": "https://i2.hdslb.com/bfs/archive/56d0fb489cbd387c748d815aca5b7d7961d3e601.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1Du4y1q7rr",
+      "platform": "bilibili",
+      "videoId": "BV1Du4y1q7rr",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Du4y1q7rr&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:54:06.419Z",
+      "stats": {
+        "views": 4327,
+        "likes": 277,
+        "comments": 44,
+        "favorites": 108,
+        "coins": 123,
+        "shares": 26,
+        "publishedAt": "2023-08-19",
+        "fetchedAt": "2026-12-01T23:54:27.636Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-08-19",
+      "coverColor": "#7e6348",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "9a54db78",
+      "title": "眼泪运行的轨迹是「眼 鼻 嘴（EYES NOSE LIPS）」",
+      "client": "呜米",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "别说对不起\n\n原唱：TAEYANG（太阳）\n翻唱：@呜米  \n混音：@Tachibana太太  \n曲绘：高级员工鳐\n歌词：只吃甜柿\n视频：@齐藤樂樂",
+      "thumb": "https://i0.hdslb.com/bfs/archive/8505bf32b1a68e940bb0ea87335a3b863fec8a38.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1cP411x7PL",
+      "platform": "bilibili",
+      "videoId": "BV1cP411x7PL",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cP411x7PL&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:53:33.921Z",
+      "stats": {
+        "views": 275604,
+        "likes": 12890,
+        "comments": 736,
+        "favorites": 6665,
+        "coins": 7893,
+        "shares": 1005,
+        "publishedAt": "2023-08-07",
+        "fetchedAt": "2026-12-01T23:54:27.634Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-08-07",
+      "coverColor": "#828fa6",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "呜米"
+      ]
+    },
+    {
+      "id": "cbd1424f",
+      "title": "“活着就是客人，死后就是商品”「シャンテイ/shanti」",
+      "client": "呜米",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "俺で良けりゃ話してくんない？\n\n本家sm39336579\n翻唱﻿@呜米 \n混音﻿@Tachibana太太 \n曲绘﻿@双响人 \n视频﻿@齐藤樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/e9b6c434fe80ae3202da6529be6204e40f02a43d.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1mM41137ZA",
+      "platform": "bilibili",
+      "videoId": "BV1mM41137ZA",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1mM41137ZA&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:53:13.185Z",
+      "stats": {
+        "views": 682702,
+        "likes": 63597,
+        "comments": 929,
+        "favorites": 30250,
+        "coins": 13204,
+        "shares": 2403,
+        "publishedAt": "2023-05-13",
+        "fetchedAt": "2026-12-01T23:54:27.434Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-05-13",
+      "coverColor": "#b76f9a",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "呜米"
+      ]
+    },
+    {
+      "id": "748e18a0",
+      "title": "客官不可以【双女声】",
+      "client": "MeUmy",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "",
+      "tags": [],
+      "description": "哎呀情人节快乐呀您！\n\n原唱：徐良x小凌\n翻唱：咩栗x呜米\n混音：橘太太\n图：十三天\npv：齐藤樂樂",
+      "thumb": "https://i2.hdslb.com/bfs/archive/66354d72c2ec1d5cee22dbd1770f1e9abebbf2d7.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1w54y1P75M",
+      "platform": "bilibili",
+      "videoId": "BV1w54y1P75M",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1w54y1P75M&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:52:33.415Z",
+      "stats": {
+        "views": 2289695,
+        "likes": 101205,
+        "comments": 2412,
+        "favorites": 59032,
+        "coins": 48042,
+        "shares": 7360,
+        "publishedAt": "2023-02-14",
+        "fetchedAt": "2026-12-01T23:54:27.432Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流",
+        "一图流"
+      ],
+      "publishedAt": "2023-02-14",
+      "coverColor": "#f4d8c7",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
+      "id": "bf8e876e",
+      "title": "【原创oc动画】丶Flos×カトラリー丶碳酸花茶味の回忆【栗子×小临】",
+      "client": "其他",
+      "category": "原创手书",
+      "year": 2023,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "午后，庭院边的缘廊，\n一杯碳酸花茶突然被打翻了。\n----------------------------------------------------------------------------\n【负责了剧情分镜构思和歌词翻译】\n【oc小临的创作者】小萤：\n第一次合唱！和栗子都很喜欢原版mashup！\n也是第一次尝试制作，\n把oc、剧情向手书、mv和翻唱结合起来的作品...！\n是耗费了大量时间精力经费和心血，最终才能完成的作品。\n鉴于篇幅问题，\n仅狠狠表达“老师们都是神”这个真命题，\n花式夸(fa)夸(dian)各位老师的片段，还是详见评论吧w\n----------------------------------------------------------------------------\n·原曲：BV15W411X73b\n·Music：梦境_不愿醒来\n·Vocal：三日月临_Nozomi & 栗七浔\n·Mix：宵夜混音铺   \n·Illust：海洋固體廢棄物 \n·Movie：齐藤樂樂\n·特别鸣谢资助：水水水_3wwwater\n\nPs.：当然，我们有向梦境老师申请翻唱授权。\n网易云指路：https://y.music.163.com/m/song?id=2087774150",
+      "thumb": "https://i2.hdslb.com/bfs/archive/4157613e9b07d83edd2200a2c16ab67811d8eac8.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1Nu411A7Kf",
+      "platform": "bilibili",
+      "videoId": "BV1Nu411A7Kf",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Nu411A7Kf&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:49:30.133Z",
+      "stats": {
+        "views": 95302,
+        "likes": 11436,
+        "comments": 205,
+        "favorites": 8524,
+        "coins": 3035,
+        "shares": 716,
+        "publishedAt": "2023-09-11",
+        "fetchedAt": "2026-12-01T23:54:27.163Z"
+      },
+      "categories": [
+        "原创手书",
+        "同人/OC"
+      ],
+      "publishedAt": "2023-09-11",
+      "coverColor": "#ad8b78",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "173c4e50",
+      "title": "【茶冷Karon】终章 Beat on Dream on",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "策划：JkIris21\n曲绘：内海\nPv：齐藤樂樂\n在最后，和大家在不远的未来再相见！\n—————————————\n茶冷_Channel：https://space.bilibili.com/741520",
+      "thumb": "https://i2.hdslb.com/bfs/archive/11e429e8acff42669180424f5d2e6afa74ed6aca.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1Jh4y117T3",
+      "platform": "bilibili",
+      "videoId": "BV1Jh4y117T3",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Jh4y117T3&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:47:55.712Z",
+      "stats": {
+        "views": 5112,
+        "likes": 553,
+        "comments": 102,
+        "favorites": 150,
+        "coins": 155,
+        "shares": 37,
+        "publishedAt": "2023-07-17",
+        "fetchedAt": "2026-12-01T23:54:27.163Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-07-17",
+      "coverColor": "#1d304e",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "24cfb74e",
+      "title": "【瑞芙Reve/毕业纪念】Change My Future",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "策划：JkIris21\n曲绘：内海\nPv：齐藤樂樂\n——————————————\n未来一切顺利，祝好\n——————————————\n瑞芙Reve：https://space.bilibili.com/666726802?spm_id_from=333.337.0.0",
+      "thumb": "https://i0.hdslb.com/bfs/archive/265482c0465395d14367e13825b2fad33957b94c.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1qo4y1T7Y6",
+      "platform": "bilibili",
+      "videoId": "BV1qo4y1T7Y6",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1qo4y1T7Y6&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:47:22.727Z",
+      "stats": {
+        "views": 1965,
+        "likes": 111,
+        "comments": 22,
+        "favorites": 43,
+        "coins": 34,
+        "shares": 9,
+        "publishedAt": "2023-06-07",
+        "fetchedAt": "2026-12-01T23:54:27.162Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2023-06-07",
+      "coverColor": "#b28470",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "b9404c7f",
+      "title": "超A疯批🖕𝙍𝙊𝙂𝘼𝙄🖕一秒燃炸！【pv付】",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "泉：终于生出来了555喜极而泣 身为尤宝歌迷开心的晕厥；； 听到这首感觉太适合尤宝了立马就冲去找她约歌 果然！她真的太会唱呜呜呜把我也带的变帅了；；圆梦23🙏🙏感谢尤神和各位神staff的帮助！！能和尤神合唱真的太好了！\n\n尤：真的很久以前约的歌了，那时泉泉还不是泉泉（仰望）时隔这么久还能顺利产出，从演唱到混音到立绘到pv都是坠完美的，真的很感谢所有参与的staff！开心到哽咽！！！！泉宝是阳着录的，还能这么稳这么好听是真的很牛逼！也很感谢泉泉里里外外和各位参与的老师们沟通真的辛苦了！！！能一起合唱真的太好了！\n\n本家：ローガイ / FloweR・Anoyoru\nhttps://youtu.be/_fw587rWnU8\n翻唱：暴躁老尤，星间泉\n混音：懒菌\npv：齐藤樂樂\n封面：黑桐kokuto\n曲绘：卡岚Caln\n\n成品完美的想哭 请大家多多三连支持一下好吗！！关注尤神！！！",
+      "thumb": "https://i1.hdslb.com/bfs/archive/ac94c7786be562bb98bc8797bcfacb14d62762c6.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1jM4y1Q75W",
+      "platform": "bilibili",
+      "videoId": "BV1jM4y1Q75W",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jM4y1Q75W&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:46:51.150Z",
+      "stats": {
+        "views": 4622,
+        "likes": 500,
+        "comments": 51,
+        "favorites": 168,
+        "coins": 171,
+        "shares": 26,
+        "publishedAt": "2023-02-11",
+        "fetchedAt": "2026-12-01T23:54:26.975Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2023-02-11",
+      "coverColor": "#d8c04c",
+      "colorFamily": "yellow",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "e1697d5f",
+      "title": "🌺",
+      "client": "勺Shaun",
+      "category": "虚拟主播",
+      "year": 2023,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "原曲  BV1wp4y147tx \n翻唱 勺Shaun",
+      "thumb": "https://i0.hdslb.com/bfs/archive/091df815ea84794967d3c691f3499fbe008019ee.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1184y187wW",
+      "platform": "bilibili",
+      "videoId": "BV1184y187wW",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1184y187wW&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:45:18.862Z",
+      "stats": {
+        "views": 76481,
+        "likes": 6105,
+        "comments": 166,
+        "favorites": 2830,
+        "coins": 1767,
+        "shares": 275,
+        "publishedAt": "2023-01-13",
+        "fetchedAt": "2026-12-01T23:54:27.008Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2023-01-13",
+      "coverColor": "#b97a77",
+      "colorFamily": "red",
+      "clientKeys": [
+        "勺Shaun"
+      ]
+    },
+    {
+      "id": "1c88ec80",
+      "title": "勺勇者",
+      "client": "其他",
+      "category": "同人/OC",
+      "year": 2022,
+      "role": "",
+      "tags": [],
+      "description": "原曲：孤勇者\nBV1wr4y1y7nx\n\n填词翻唱，感谢各位stf的帮助，勺宝，生日快乐！\n画师：Yisaen\n后期：齐藤乐乐\n演唱：小西施\n填词：即兴屠龙的兔子\nmix：恩德",
+      "thumb": "https://i0.hdslb.com/bfs/archive/4bfae8382bd2ab0b4ee6f186ef93581e493d3605.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1Ar4y167Rt",
+      "platform": "bilibili",
+      "videoId": "BV1Ar4y167Rt",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ar4y167Rt&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:52:10.542Z",
+      "stats": {
+        "views": 875,
+        "likes": 68,
+        "comments": 5,
+        "favorites": 16,
+        "coins": 12,
+        "shares": 4,
+        "publishedAt": "2022-03-03",
+        "fetchedAt": "2026-12-01T23:54:27.426Z"
+      },
+      "categories": [
+        "同人/OC",
+        "一图流"
+      ],
+      "publishedAt": "2022-03-03",
+      "coverColor": "#dae6f0",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "2b4092fb",
+      "title": "【原创手书】  cold  -忏悔者的妄想",
+      "client": "其他",
+      "category": "同人/OC",
+      "year": 2022,
+      "role": "PV动画",
+      "tags": [
+        "原创手书"
+      ],
+      "description": "歌：Nao'ymt - Cold\n绘制：yuesin月罪\n参演：大柯，月罪\n视频制作：齐藤樂樂\n是柯罪cp手书哒，虽然我的产品本该甜甜，但是be爱好者不请自来【【",
+      "thumb": "https://i2.hdslb.com/bfs/archive/f96e2a3eb2e218a3cde8614c926024744ed62849.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1HV4y1n76u",
+      "platform": "bilibili",
+      "videoId": "BV1HV4y1n76u",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1HV4y1n76u&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:44:37.184Z",
+      "stats": {
+        "views": 6687,
+        "likes": 787,
+        "comments": 23,
+        "favorites": 231,
+        "coins": 188,
+        "shares": 16,
+        "publishedAt": "2022-07-07",
+        "fetchedAt": "2026-12-01T23:54:26.978Z"
+      },
+      "categories": [
+        "同人/OC",
+        "原创手书"
+      ],
+      "publishedAt": "2022-07-07",
+      "coverColor": "#93a9c8",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "e66f048d",
+      "title": "【VTB片头视频展示】榎原凉音片头PV",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2022,
+      "role": "PV制作",
+      "tags": [
+        "Vtb片头展示"
+      ],
+      "description": "是单子展示！\n\n视频仅供展示，版权归制作和委托方所有！\n\nBGM:Colorful Lemonade\nvtb：榎原凉音的个人空间_哔哩哔哩_bilibili",
+      "thumb": "https://i0.hdslb.com/bfs/archive/28d7772de1c9382693576e903ed425c20dbd4e09.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1e94y1R7vu",
+      "platform": "bilibili",
+      "videoId": "BV1e94y1R7vu",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1e94y1R7vu&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:39:56.623Z",
+      "stats": {
+        "views": 1331,
+        "likes": 13,
+        "comments": 2,
+        "favorites": 20,
+        "coins": 6,
+        "shares": 12,
+        "publishedAt": "2022-07-05",
+        "fetchedAt": "2026-12-01T23:54:26.975Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2022-07-05",
+      "coverColor": "#eec08b",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "5fce5777",
+      "title": "想要体会羞耻的感觉，直到疼痛为止",
+      "client": "勺Shaun",
+      "category": "虚拟主播",
+      "year": 2022,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "原曲\nDECO*27 - 乙女解剖 feat. 初音未来 (TeddyLoid Alllies Remix)\n\nOriginal Music: DECO*27\nRemixed by TeddyLoid\n\nOriginal Movie by OTOIRO\nReconstructor: Yuma Saito\n\nDECO*27 - 乙女解剖 feat. 初音未来\nhttps://www.bilibili.com/video/BV1Vt411H7j8/\n\n翻唱：勺Shaun\n混音：Heki\n曲绘：鱼朽\n视频：齐藤乐乐",
+      "thumb": "https://i1.hdslb.com/bfs/archive/516bb2f5702078b0ff6c7bba42d828a700558a22.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1eU4y1Z7zw",
+      "platform": "bilibili",
+      "videoId": "BV1eU4y1Z7zw",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eU4y1Z7zw&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:34:37.334Z",
+      "stats": {
+        "views": 571508,
+        "likes": 37136,
+        "comments": 570,
+        "favorites": 21213,
+        "coins": 13035,
+        "shares": 2147,
+        "publishedAt": "2022-03-03",
+        "fetchedAt": "2026-12-01T23:54:26.701Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2022-03-03",
+      "coverColor": "#684354",
+      "colorFamily": "pink",
+      "clientKeys": [
+        "勺Shaun"
+      ]
+    },
+    {
+      "id": "b0685f61",
+      "title": "【冰川双子/MEME】HIP",
+      "client": "其他",
+      "categories": [
+        "同人/OC",
+        "原创手书"
+      ],
+      "year": 2021,
+      "role": "",
+      "tags": [],
+      "description": "纱夜和日菜生日快乐——\n第一次试了试做梗视频，希望大家看得开心w\n——————\n绘：WALluka\n剪辑：@サイト樂樂",
+      "thumb": "https://i1.hdslb.com/bfs/archive/56ea34d2da440c87b3050ae7fa70579db071e5f0.jpg",
+      "featured": false,
+      "published": true,
+      "category": "同人/OC",
+      "url": "https://www.bilibili.com/video/BV1hK4y1U7h7",
+      "platform": "bilibili",
+      "videoId": "BV1hK4y1U7h7",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hK4y1U7h7&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "stats": {
+        "views": 404105,
+        "likes": 31845,
+        "comments": 645,
+        "favorites": 24238,
+        "coins": 17933,
+        "shares": 3010,
+        "publishedAt": "2021-03-19",
+        "fetchedAt": "2026-12-01T23:54:30.625Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-01T22:35:19.826Z",
+      "publishedAt": "2021-03-19",
+      "coverColor": "#31a9c3",
+      "colorFamily": "cyan",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "26afa2d6",
+      "title": "【Re:os】 巴别塔庆典 | “欢迎来到自说自话王国”",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2021,
+      "role": "",
+      "tags": [],
+      "description": "“这里是自说自话王国欢迎光临”\n原曲：吴青峰 《巴别塔庆典》\n作词：吴青峰\n作曲：吴青峰\n编曲：吴青峰/徐千秀\nVocal：卡欧斯Chaos / 瑞芙Reve\nMix：勺Shaun\nIllust：白金西瓜霜\nMovie：齐藤樂樂\n录制：801录音鸽\n\n这是一首由一日限定组合【Re:os】为大家带来的《巴别塔庆典》。\nRe 取自 Reve，代表 “重新”； os 取自 Chaos，代表“内心独白(Overlapping sound)”。\n在这样一个人人都在自说自话的世界，我们是不是应该重新找到自己，听听自己内心的声音呢？",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ac21694f2bf33a9de8da68b92840d95418e2deee.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1AV411B7VX",
+      "platform": "bilibili",
+      "videoId": "BV1AV411B7VX",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AV411B7VX&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:51:39.021Z",
+      "stats": {
+        "views": 138857,
+        "likes": 7310,
+        "comments": 421,
+        "favorites": 3733,
+        "coins": 3778,
+        "shares": 631,
+        "publishedAt": "2021-01-30",
+        "fetchedAt": "2026-12-01T23:54:27.429Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "多图流"
+      ],
+      "publishedAt": "2021-01-30",
+      "coverColor": "#7a5f49",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "248d1f47",
+      "title": "残 响 散 歌 / 勺",
+      "client": "勺Shaun",
+      "category": "虚拟主播",
+      "year": 2021,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "",
+      "thumb": "https://i2.hdslb.com/bfs/archive/ba0c8cbdd765edc90c137f001bdbce0e3c312ab1.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1MP4y1s7rU",
+      "platform": "bilibili",
+      "videoId": "BV1MP4y1s7rU",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MP4y1s7rU&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:38:03.465Z",
+      "stats": {
+        "views": 396004,
+        "likes": 15105,
+        "comments": 399,
+        "favorites": 6937,
+        "coins": 5002,
+        "shares": 575,
+        "publishedAt": "2021-08-16",
+        "fetchedAt": "2026-12-01T23:54:26.747Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2021-08-16",
+      "coverColor": "#865354",
+      "colorFamily": "red",
+      "clientKeys": [
+        "勺Shaun"
+      ]
+    },
+    {
+      "id": "e756d0b2",
+      "title": "【BanGDream同人/pv向】Breath of Fragment",
+      "client": "其他",
+      "category": "原创手书",
+      "year": 2021,
+      "role": "PV动画",
+      "tags": [],
+      "description": "bangdream原创世界观下的同人作品《Fragment》（碎片）的pv向视频\nbgm：breath\n绘：南潮鸣\n视频制作：@齐藤樂樂  \n协助：Liberty_You、鲨鱼、Asa\n感谢这个系列开始以来一直给予我帮助和建议的朋友们，以及喜欢这个系列的粉丝们\n\n系列内容可以在lof搜Fgrp的tag   https://www.lofter.com/tag/fgrp",
+      "thumb": "https://i1.hdslb.com/bfs/archive/279bc83318e4475ea5b9d5e126c81302e1512681.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV19u411d7z9",
+      "platform": "bilibili",
+      "videoId": "BV19u411d7z9",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19u411d7z9&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:33:43.244Z",
+      "stats": {
+        "views": 69240,
+        "likes": 8563,
+        "comments": 330,
+        "favorites": 6373,
+        "coins": 7787,
+        "shares": 872,
+        "publishedAt": "2021-10-29",
+        "fetchedAt": "2026-12-01T23:54:26.724Z"
+      },
+      "categories": [
+        "原创手书",
+        "同人/OC"
+      ],
+      "publishedAt": "2021-10-29",
+      "coverColor": "#8194ba",
+      "colorFamily": "blue",
+      "clientKeys": [
+        "其他"
+      ]
+    },
+    {
+      "id": "944c7e97",
+      "title": "勺翻唱了死神",
+      "client": "勺Shaun",
+      "category": "虚拟主播",
+      "year": 2021,
+      "role": "PV动画",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "原曲 BV1g44y117vY\nstf都在PV里啦",
+      "thumb": "https://i0.hdslb.com/bfs/archive/0d34e61f5d28e54ff278c49d4a0fd909074e2b2e.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1MP4y1s7rU",
+      "platform": "bilibili",
+      "videoId": "BV1MP4y1s7rU",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MP4y1s7rU&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:28:02.833Z",
+      "stats": {
+        "views": 396004,
+        "likes": 15105,
+        "comments": 399,
+        "favorites": 6937,
+        "coins": 5002,
+        "shares": 575,
+        "publishedAt": "2021-08-16",
+        "fetchedAt": "2026-12-01T23:54:26.747Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2021-08-16",
+      "coverColor": "#695880",
+      "colorFamily": "purple",
+      "clientKeys": [
+        "勺Shaun"
+      ]
+    },
+    {
+      "id": "2a90ffd7",
+      "title": "大家好，我就随便唱唱Machine Gun",
+      "client": "勺Shaun",
+      "category": "虚拟主播",
+      "year": 2021,
+      "role": "PV制作",
+      "tags": [
+        "翻唱PV"
+      ],
+      "description": "stff列表在pv里啦\n原曲 BV14W411r7qU",
+      "thumb": "https://i0.hdslb.com/bfs/archive/acb3af70e46282a9d2e60fc6237e9ffeac006f50.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1BP4y1476s",
+      "platform": "bilibili",
+      "videoId": "BV1BP4y1476s",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1BP4y1476s&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:27:21.519Z",
+      "stats": {
+        "views": 333041,
+        "likes": 28041,
+        "comments": 522,
+        "favorites": 11373,
+        "coins": 5930,
+        "shares": 785,
+        "publishedAt": "2021-07-23",
+        "fetchedAt": "2026-12-01T23:54:26.743Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流",
+        "术力口"
+      ],
+      "publishedAt": "2021-07-23",
+      "coverColor": "#d77f5d",
+      "colorFamily": "orange",
+      "clientKeys": [
+        "勺Shaun"
+      ]
+    },
+    {
+      "id": "269c7f4e",
+      "title": "'HELICOPTER' | 一起飞向更高的地方吧 【万粉纪念翻唱】",
+      "client": "其他",
+      "category": "虚拟主播",
+      "year": 2020,
+      "role": "",
+      "tags": [],
+      "description": "I’ll shine for everyone who’s with me here.\n\n原唱：CLC\n原曲出处：BV1ti4y1u7Y1\n翻唱：瑞芙Reve\nMix：三星堆工作室\nIllust：半月华歌\nMovie：齐藤樂樂\n封面：半月华歌＆齐藤樂樂\n选曲：瑞芙Reve",
+      "thumb": "https://i0.hdslb.com/bfs/archive/b30d89fe1af4ab4c952fd53bd7c77a6ac8ad45e6.jpg",
+      "featured": false,
+      "published": true,
+      "url": "https://www.bilibili.com/video/BV1cK411g7Rd",
+      "platform": "bilibili",
+      "videoId": "BV1cK411g7Rd",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cK411g7Rd&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "isDemo": false,
+      "createdAt": "2026-12-01T20:51:09.028Z",
+      "stats": {
+        "views": 12657,
+        "likes": 1175,
+        "comments": 89,
+        "favorites": 534,
+        "coins": 930,
+        "shares": 72,
+        "publishedAt": "2020-12-27",
+        "fetchedAt": "2026-12-01T23:54:27.196Z"
+      },
+      "categories": [
+        "虚拟主播",
+        "一图流"
+      ],
+      "publishedAt": "2020-12-27",
+      "coverColor": "#ede4a9",
+      "colorFamily": "yellow",
+      "clientKeys": [
+        "其他"
+      ]
+    }
+  ],
+  "publicClients": [
+    {
+      "name": "MeUmy",
+      "count": 46
+    },
+    {
+      "name": "咩栗",
+      "count": 4
+    },
+    {
+      "name": "呜米",
+      "count": 6
+    },
+    {
+      "name": "深渊之歌",
+      "count": 5
+    },
+    {
+      "name": "牧羊人之心",
+      "count": 1
+    },
+    {
+      "name": "勺Shaun",
+      "count": 5
+    },
+    {
+      "name": "其他",
+      "count": 22
+    }
+  ],
+  "schedule": [
+    {
+      "month": "2026-12",
+      "status": "limited",
+      "slots": 4,
+      "booked": 3,
+      "note": "本月剩余 1 个短片档期",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-01",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-02",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-03",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-04",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-05",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-06",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    },
+    {
+      "month": "2027-07",
+      "status": "open",
+      "slots": 4,
+      "booked": 0,
+      "note": "开放预约",
+      "updatedAt": "2026-12-01T20:29:06.946Z"
+    }
+  ],
+  "process": [
+    {
+      "id": "process-1",
+      "title": "档期预约",
+      "duration": "建议提前 1 个月",
+      "description": "先确认档期与大致方向。个人约稿与商用约稿都建议提前一个月预约；商用需另签「视频内容委托创作框架协议合同」，走正规报税流程并盖公章回寄。",
+      "output": "档期确认 · 合作方式"
+    },
+    {
+      "id": "process-2",
+      "title": "需求与报价",
+      "duration": "1–3 天",
+      "description": "根据期望效果确认片长、分镜、素材与制作范围，敲定 PV 总金额；确认后支付 20% 预付款锁档。",
+      "output": "报价确认 · 20% 预付款"
+    },
+    {
+      "id": "process-3",
+      "title": "DemoA 确认",
+      "duration": "3–5 天",
+      "description": "产出 DemoA，确认风格、节奏与画面方向后再进入正式制作。DemoA 产出后预付款不可退。",
+      "output": "DemoA · 风格确认"
+    },
+    {
+      "id": "process-4",
+      "title": "正式制作",
+      "duration": "曲绘 5–14 天 / 手书 14 天起",
+      "description": "完成精剪、合成、动效与字幕。曲绘 PV 按一图流 / 多图流排期；手书 PV 根据分镜复杂程度，工期约 14–30 天。",
+      "output": "精剪成片"
+    },
+    {
+      "id": "process-5",
+      "title": "截稿与尾款",
+      "duration": "截稿后",
+      "description": "交付成片与平台适配版本，支付剩余 80% 尾款；商用约稿同步完成合同、开票与盖章回寄流程。",
+      "output": "成片 · 尾款 · 商用合同"
+    }
+  ],
+  "processNote": "个人约稿与商用约稿使用同一套制作流程，都建议提前一个月预约；商用需另签框架合同并走正规报税流程。",
+  "pricing": [
+    {
+      "id": "price-1",
+      "name": "曲绘 PV · 一图流",
+      "price": "¥500–800",
+      "unit": "价格区间 / 条",
+      "description": "以排版与分镜为主，适合素材较少的曲绘翻唱 PV。",
+      "features": [
+        "工期 5–14 天",
+        "一图流 / 排版分镜",
+        "按画面复杂度浮动"
+      ],
+      "badge": "",
+      "featured": false
+    },
+    {
+      "id": "price-2",
+      "name": "曲绘 PV · 多图流",
+      "price": "¥650–1,000",
+      "unit": "价格区间 / 条",
+      "description": "多张曲绘与插画参与，镜头、动效和素材调度更多。",
+      "features": [
+        "工期 10–14 天",
+        "多图分镜 / 动效",
+        "按素材量与复杂度浮动"
+      ],
+      "badge": "",
+      "featured": false
+    },
+    {
+      "id": "price-3",
+      "name": "手书 PV",
+      "price": "¥1,200–3,000",
+      "unit": "价格区间 / 条",
+      "description": "根据分镜复杂程度定制，适合完整手书、剧情向或原创 PV。",
+      "features": [
+        "工期 14–30 天",
+        "按分镜复杂度报价",
+        "手书 / 剧情向"
+      ],
+      "badge": "",
+      "featured": true
+    }
+  ],
+  "pricingNote": "以上为个人约稿参考价格，最终报价会按分镜、画面数量与制作复杂度浮动。商用约稿需签订框架合同并走正规报税交易流程，价格与排期单独确认。",
+  "pricingTerms": [
+    "预付款 20%：确认 PV 总金额后支付；DemoA 产出后预付款不可退。",
+    "DemoA：3–5 天产出，确认风格后继续制作。曲绘 PV 工期 5–14 天，手书 PV 工期 14–30 天。",
+    "尾款：截稿后支付剩余 80%。",
+    "作者原因 / 不可抗力：无法推进时，预付款可全额退还，或将项目降级为预算 200 左右的 PV 质量。",
+    "甲方终止：DemoA 产出后，因不满意或不可抗力导致稿件终止制作，预付款不可退。",
+    "商用约稿：需签订「视频内容委托创作框架协议合同」，走正规报税交易流程，盖公章回寄。"
+  ],
+  "currentMonth": "2026-12",
+  "statsSyncedAt": "2026-12-01T23:54:31.611Z",
+  "updatedAt": "2026-12-01T23:54:31.611Z"
+}
