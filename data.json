@@ -21,7 +21,7 @@
   "categories": [
     {
       "name": "虚拟主播",
-      "count": 72
+      "count": 73
     },
     {
       "name": "游戏类",
@@ -33,7 +33,7 @@
     },
     {
       "name": "原创手书",
-      "count": 17
+      "count": 18
     },
     {
       "name": "术力口",
@@ -58,6 +58,45 @@
   ],
   "works": [
     {
+      "id": "dda73cd3",
+      "title": "【咩栗x呜米】写作假【原创曲/手书pv】",
+      "client": "MeUmy",
+      "categories": [
+        "虚拟主播",
+        "原创手书"
+      ],
+      "year": 2026,
+      "role": "",
+      "tags": [],
+      "description": "一场为所有人而又不为任何人的演出。\n\nMeUmy第三张专辑「第三人称」最后一支原创曲\n原唱：咩栗/呜米\n制作人/作曲/编曲：AiChen\n作词：北极星Polaris_D\n音频编辑：月才企划\n混音/母带：阿姆斯特朗\n作家：無（MU）\n脚本/导演：MeUmy\n演员：咩栗/呜米/Osor/Flormiar/咩栗·奥索兰/呜米·弗洛玫尔/咩栗（高中）/呜米（高中）\n曲绘：Kmin\n画面监制：双响人\n视频：齐藤樂樂\n出品：@VirtualUnion\n特邀嘉宾：小米花\n————————————————————\n♢不安全出口 BV1AQNW6WEhu\n♢種 BV1Sqeq6GEhf\n♢毒芽 BV1oKaq61EnH\n♢不再生 BV1H9s36AEGj\n♦ 写作假（家）",
+      "thumb": "https://i0.hdslb.com/bfs/archive/f4c658eab27ddce3a5ce73f5148698630ee18870.jpg",
+      "featured": false,
+      "published": true,
+      "category": "虚拟主播",
+      "url": "https://www.bilibili.com/video/BV1b9ULzwEa5",
+      "platform": "bilibili",
+      "videoId": "BV1b9ULzwEa5",
+      "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1b9ULzwEa5&page=1&high_quality=1&danmaku=0&autoplay=0",
+      "publishedAt": "2026-12-25",
+      "coverColor": "#866e5a",
+      "colorFamily": "orange",
+      "stats": {
+        "views": 50412,
+        "likes": 4711,
+        "comments": 763,
+        "favorites": 2496,
+        "coins": 3008,
+        "shares": 256,
+        "publishedAt": "2026-12-25",
+        "fetchedAt": "2026-12-25T17:06:51.724Z"
+      },
+      "isDemo": false,
+      "createdAt": "2026-12-25T17:06:25.934Z",
+      "clientKeys": [
+        "MeUmy"
+      ]
+    },
+    {
       "id": "893f7413",
       "title": "【呜米x咩栗】「不再生」【原创曲/手书PV】",
       "client": "MeUmy",
@@ -78,14 +117,14 @@
       "videoId": "BV1H9s36AEGj",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1H9s36AEGj&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 165168,
-        "likes": 12055,
-        "comments": 1683,
-        "favorites": 6845,
-        "coins": 6610,
-        "shares": 901,
+        "views": 192718,
+        "likes": 13182,
+        "comments": 1724,
+        "favorites": 7465,
+        "coins": 7200,
+        "shares": 1066,
         "publishedAt": "2026-11-20",
-        "fetchedAt": "2026-12-04T19:52:29.134Z"
+        "fetchedAt": "2026-12-25T17:06:51.448Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:40:31.328Z",
@@ -117,14 +156,14 @@
       "videoId": "BV1oKaq61EnH",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1oKaq61EnH&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 293444,
-        "likes": 24976,
-        "comments": 960,
-        "favorites": 11517,
-        "coins": 7035,
-        "shares": 814,
+        "views": 305575,
+        "likes": 25369,
+        "comments": 966,
+        "favorites": 11814,
+        "coins": 7152,
+        "shares": 842,
         "publishedAt": "2026-10-02",
-        "fetchedAt": "2026-12-04T19:52:29.134Z"
+        "fetchedAt": "2026-12-25T17:06:51.451Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:40:12.178Z",
@@ -156,14 +195,14 @@
       "videoId": "BV1Sqeq6GEhf",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Sqeq6GEhf&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 217566,
-        "likes": 16129,
-        "comments": 939,
-        "favorites": 8595,
-        "coins": 6996,
-        "shares": 898,
+        "views": 229351,
+        "likes": 16317,
+        "comments": 946,
+        "favorites": 8718,
+        "coins": 7108,
+        "shares": 924,
         "publishedAt": "2026-09-26",
-        "fetchedAt": "2026-12-04T19:52:29.042Z"
+        "fetchedAt": "2026-12-25T17:06:51.448Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:39:50.686Z",
@@ -195,14 +234,14 @@
       "videoId": "BV1AQNW6WEhu",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AQNW6WEhu&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 415881,
-        "likes": 32598,
-        "comments": 1592,
-        "favorites": 13735,
-        "coins": 9300,
-        "shares": 1095,
+        "views": 428530,
+        "likes": 32814,
+        "comments": 1589,
+        "favorites": 13865,
+        "coins": 9394,
+        "shares": 1116,
         "publishedAt": "2026-07-17",
-        "fetchedAt": "2026-12-04T19:52:29.032Z"
+        "fetchedAt": "2026-12-25T17:06:51.453Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:39:34.165Z",
@@ -234,14 +273,14 @@
       "videoId": "BV1EUVc6iELB",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1EUVc6iELB&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 288816,
-        "likes": 25631,
-        "comments": 4201,
-        "favorites": 13155,
-        "coins": 9847,
-        "shares": 1417,
+        "views": 293724,
+        "likes": 25702,
+        "comments": 4204,
+        "favorites": 13223,
+        "coins": 9906,
+        "shares": 1434,
         "publishedAt": "2026-05-27",
-        "fetchedAt": "2026-12-04T19:52:28.867Z"
+        "fetchedAt": "2026-12-25T17:06:51.203Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:39:16.169Z",
@@ -273,14 +312,14 @@
       "videoId": "BV1JdZWBLEBS",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JdZWBLEBS&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 183853,
-        "likes": 16067,
-        "comments": 2045,
-        "favorites": 6001,
-        "coins": 6666,
-        "shares": 573,
+        "views": 186956,
+        "likes": 16089,
+        "comments": 2047,
+        "favorites": 6014,
+        "coins": 6674,
+        "shares": 575,
         "publishedAt": "2026-02-21",
-        "fetchedAt": "2026-12-04T19:52:28.875Z"
+        "fetchedAt": "2026-12-25T17:06:51.204Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:38:50.950Z",
@@ -312,14 +351,14 @@
       "videoId": "BV13BWX6hEic",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13BWX6hEic&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 148562,
-        "likes": 12909,
-        "comments": 373,
-        "favorites": 8298,
-        "coins": 4842,
-        "shares": 333,
+        "views": 169962,
+        "likes": 13832,
+        "comments": 382,
+        "favorites": 8940,
+        "coins": 5041,
+        "shares": 373,
         "publishedAt": "2026-11-13",
-        "fetchedAt": "2026-12-04T19:52:28.449Z"
+        "fetchedAt": "2026-12-25T17:06:50.678Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:34:51.006Z",
@@ -351,14 +390,14 @@
       "videoId": "BV1JS8J6iEzn",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JS8J6iEzn&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 400,
-        "likes": 30,
+        "views": 430,
+        "likes": 33,
         "comments": 2,
-        "favorites": 24,
-        "coins": 10,
+        "favorites": 27,
+        "coins": 14,
         "shares": 5,
         "publishedAt": "2026-08-19",
-        "fetchedAt": "2026-12-04T19:52:28.443Z"
+        "fetchedAt": "2026-12-25T17:06:50.678Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:34:01.355Z",
@@ -390,14 +429,14 @@
       "videoId": "BV15zW162Epk",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV15zW162Epk&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 3427,
-        "likes": 209,
-        "comments": 104,
-        "favorites": 28,
+        "views": 3994,
+        "likes": 214,
+        "comments": 132,
+        "favorites": 31,
         "coins": 63,
-        "shares": 13,
+        "shares": 14,
         "publishedAt": "2026-11-12",
-        "fetchedAt": "2026-12-04T19:52:28.324Z"
+        "fetchedAt": "2026-12-25T17:06:50.678Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:33:35.859Z",
@@ -429,14 +468,14 @@
       "videoId": "BV1VgWb6aE1S",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1VgWb6aE1S&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 3094,
-        "likes": 235,
+        "views": 3181,
+        "likes": 238,
         "comments": 58,
-        "favorites": 43,
+        "favorites": 45,
         "coins": 39,
         "shares": 6,
         "publishedAt": "2026-11-10",
-        "fetchedAt": "2026-12-04T19:52:28.320Z"
+        "fetchedAt": "2026-12-25T17:06:50.586Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:33:11.706Z",
@@ -468,14 +507,14 @@
       "videoId": "BV124446XEP5",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV124446XEP5&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 3759,
+        "views": 3803,
         "likes": 252,
         "comments": 58,
-        "favorites": 64,
+        "favorites": 65,
         "coins": 49,
         "shares": 18,
         "publishedAt": "2026-11-06",
-        "fetchedAt": "2026-12-04T19:52:28.265Z"
+        "fetchedAt": "2026-12-25T17:06:50.428Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:32:51.295Z",
@@ -507,14 +546,14 @@
       "videoId": "BV1ps4F6gEZH",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ps4F6gEZH&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 2526,
-        "likes": 193,
-        "comments": 76,
+        "views": 2554,
+        "likes": 194,
+        "comments": 77,
         "favorites": 27,
         "coins": 46,
         "shares": 10,
         "publishedAt": "2026-11-02",
-        "fetchedAt": "2026-12-04T19:52:28.265Z"
+        "fetchedAt": "2026-12-25T17:06:50.416Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:32:30.189Z",
@@ -546,14 +585,14 @@
       "videoId": "BV1owng65EQn",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1owng65EQn&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 8922,
-        "likes": 1213,
+        "views": 10262,
+        "likes": 1268,
         "comments": 166,
-        "favorites": 1089,
-        "coins": 533,
-        "shares": 76,
+        "favorites": 1146,
+        "coins": 562,
+        "shares": 79,
         "publishedAt": "2026-11-01",
-        "fetchedAt": "2026-12-04T19:52:28.139Z"
+        "fetchedAt": "2026-12-25T17:06:50.401Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:32:01.055Z",
@@ -585,14 +624,14 @@
       "videoId": "BV1dBxA6PEcw",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1dBxA6PEcw&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 265820,
-        "likes": 18973,
-        "comments": 735,
-        "favorites": 11271,
-        "coins": 8868,
-        "shares": 920,
+        "views": 285304,
+        "likes": 19539,
+        "comments": 725,
+        "favorites": 11689,
+        "coins": 9140,
+        "shares": 956,
         "publishedAt": "2026-10-30",
-        "fetchedAt": "2026-12-04T19:52:28.141Z"
+        "fetchedAt": "2026-12-25T17:06:50.242Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:31:22.033Z",
@@ -624,14 +663,14 @@
       "videoId": "BV1Dmnm6MEKT",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Dmnm6MEKT&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 434769,
-        "likes": 39489,
-        "comments": 623,
-        "favorites": 14716,
-        "coins": 7964,
-        "shares": 1055,
+        "views": 468836,
+        "likes": 39925,
+        "comments": 627,
+        "favorites": 15064,
+        "coins": 8102,
+        "shares": 1088,
         "publishedAt": "2026-10-23",
-        "fetchedAt": "2026-12-04T19:52:28.087Z"
+        "fetchedAt": "2026-12-25T17:06:50.399Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:31:05.533Z",
@@ -663,14 +702,14 @@
       "videoId": "BV1g6eD6mETA",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1g6eD6mETA&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 235976,
-        "likes": 22702,
-        "comments": 460,
-        "favorites": 15273,
-        "coins": 6662,
-        "shares": 507,
+        "views": 248672,
+        "likes": 23262,
+        "comments": 461,
+        "favorites": 15804,
+        "coins": 6742,
+        "shares": 518,
         "publishedAt": "2026-09-19",
-        "fetchedAt": "2026-12-04T19:52:28.085Z"
+        "fetchedAt": "2026-12-25T17:06:50.152Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:30:44.903Z",
@@ -702,14 +741,14 @@
       "videoId": "BV1jNtd6sEzs",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jNtd6sEzs&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 197016,
-        "likes": 14237,
-        "comments": 432,
-        "favorites": 8703,
-        "coins": 6090,
-        "shares": 599,
+        "views": 208305,
+        "likes": 14510,
+        "comments": 433,
+        "favorites": 8915,
+        "coins": 6161,
+        "shares": 619,
         "publishedAt": "2026-09-04",
-        "fetchedAt": "2026-12-04T19:52:27.936Z"
+        "fetchedAt": "2026-12-25T17:06:49.883Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:30:14.107Z",
@@ -741,14 +780,14 @@
       "videoId": "BV1Xchw6uEim",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Xchw6uEim&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 258600,
-        "likes": 16891,
-        "comments": 644,
-        "favorites": 9898,
-        "coins": 7130,
-        "shares": 1020,
+        "views": 276593,
+        "likes": 17178,
+        "comments": 648,
+        "favorites": 10118,
+        "coins": 7227,
+        "shares": 1053,
         "publishedAt": "2026-08-28",
-        "fetchedAt": "2026-12-04T19:52:27.939Z"
+        "fetchedAt": "2026-12-25T17:06:49.901Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:29:54.326Z",
@@ -780,14 +819,14 @@
       "videoId": "BV1jdjy6hEKr",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1jdjy6hEKr&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 4126,
-        "likes": 287,
+        "views": 4150,
+        "likes": 288,
         "comments": 83,
         "favorites": 39,
         "coins": 65,
         "shares": 8,
         "publishedAt": "2026-06-24",
-        "fetchedAt": "2026-12-04T19:52:27.839Z"
+        "fetchedAt": "2026-12-25T17:06:49.628Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:29:36.205Z",
@@ -819,14 +858,14 @@
       "videoId": "BV1wp3y6xE56",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1wp3y6xE56&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 9271,
-        "likes": 562,
-        "comments": 181,
-        "favorites": 46,
-        "coins": 180,
-        "shares": 40,
+        "views": 9690,
+        "likes": 568,
+        "comments": 183,
+        "favorites": 47,
+        "coins": 182,
+        "shares": 41,
         "publishedAt": "2026-07-29",
-        "fetchedAt": "2026-12-04T19:52:27.829Z"
+        "fetchedAt": "2026-12-25T17:06:49.364Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:29:06.757Z",
@@ -858,14 +897,14 @@
       "videoId": "BV11A346LEFr",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV11A346LEFr&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 862136,
-        "likes": 38656,
-        "comments": 994,
-        "favorites": 25451,
-        "coins": 11425,
-        "shares": 1797,
+        "views": 889429,
+        "likes": 39046,
+        "comments": 996,
+        "favorites": 25768,
+        "coins": 11530,
+        "shares": 1823,
         "publishedAt": "2026-07-31",
-        "fetchedAt": "2026-12-04T19:52:27.751Z"
+        "fetchedAt": "2026-12-25T17:06:49.682Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:28:41.241Z",
@@ -897,14 +936,14 @@
       "videoId": "BV1RdEe6qEEg",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1RdEe6qEEg&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 524303,
-        "likes": 33996,
-        "comments": 1563,
-        "favorites": 24242,
-        "coins": 9444,
-        "shares": 1310,
+        "views": 537903,
+        "likes": 34194,
+        "comments": 1570,
+        "favorites": 24497,
+        "coins": 9536,
+        "shares": 1328,
         "publishedAt": "2026-06-12",
-        "fetchedAt": "2026-12-04T19:52:27.759Z"
+        "fetchedAt": "2026-12-25T17:06:49.105Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:28:10.610Z",
@@ -936,14 +975,14 @@
       "videoId": "BV1LiEc6VEJq",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1LiEc6VEJq&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 549832,
-        "likes": 24782,
-        "comments": 753,
-        "favorites": 17187,
-        "coins": 9961,
-        "shares": 1291,
+        "views": 566641,
+        "likes": 24929,
+        "comments": 758,
+        "favorites": 17347,
+        "coins": 10061,
+        "shares": 1310,
         "publishedAt": "2026-06-05",
-        "fetchedAt": "2026-12-04T19:52:27.656Z"
+        "fetchedAt": "2026-12-25T17:06:48.869Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:27:52.455Z",
@@ -975,14 +1014,14 @@
       "videoId": "BV1Yk5965EDL",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Yk5965EDL&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 630294,
-        "likes": 29697,
-        "comments": 705,
-        "favorites": 21642,
-        "coins": 11020,
-        "shares": 1519,
+        "views": 646447,
+        "likes": 29813,
+        "comments": 710,
+        "favorites": 21812,
+        "coins": 11095,
+        "shares": 1538,
         "publishedAt": "2026-05-15",
-        "fetchedAt": "2026-12-04T19:52:27.652Z"
+        "fetchedAt": "2026-12-25T17:06:50.050Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:27:35.163Z",
@@ -1015,14 +1054,14 @@
       "videoId": "BV1eU9aBEE6m",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eU9aBEE6m&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 488115,
-        "likes": 24828,
-        "comments": 597,
-        "favorites": 15499,
-        "coins": 8788,
-        "shares": 1334,
+        "views": 498463,
+        "likes": 24915,
+        "comments": 598,
+        "favorites": 15601,
+        "coins": 8826,
+        "shares": 1347,
         "publishedAt": "2026-05-01",
-        "fetchedAt": "2026-12-04T19:52:27.564Z"
+        "fetchedAt": "2026-12-25T17:06:50.230Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:27:11.575Z",
@@ -1054,14 +1093,14 @@
       "videoId": "BV1vcdhBEECW",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vcdhBEECW&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 711427,
-        "likes": 48558,
-        "comments": 903,
-        "favorites": 28992,
-        "coins": 10034,
-        "shares": 1444,
+        "views": 722311,
+        "likes": 48641,
+        "comments": 904,
+        "favorites": 29081,
+        "coins": 10073,
+        "shares": 1453,
         "publishedAt": "2026-04-17",
-        "fetchedAt": "2026-12-04T19:52:27.563Z"
+        "fetchedAt": "2026-12-25T17:06:48.828Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:26:53.407Z",
@@ -1093,14 +1132,14 @@
       "videoId": "BV1vxDWBnE88",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vxDWBnE88&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 586729,
-        "likes": 29555,
+        "views": 597655,
+        "likes": 29637,
         "comments": 971,
-        "favorites": 20166,
-        "coins": 9815,
-        "shares": 1127,
+        "favorites": 20271,
+        "coins": 9863,
+        "shares": 1137,
         "publishedAt": "2026-04-10",
-        "fetchedAt": "2026-12-04T19:52:27.426Z"
+        "fetchedAt": "2026-12-25T17:06:48.581Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:26:31.168Z",
@@ -1132,14 +1171,14 @@
       "videoId": "BV1Qo9FBQEhs",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Qo9FBQEhs&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 434305,
-        "likes": 24203,
+        "views": 440885,
+        "likes": 24248,
         "comments": 646,
-        "favorites": 13840,
-        "coins": 8052,
-        "shares": 974,
+        "favorites": 13908,
+        "coins": 8075,
+        "shares": 977,
         "publishedAt": "2026-04-03",
-        "fetchedAt": "2026-12-04T19:52:27.319Z"
+        "fetchedAt": "2026-12-25T17:06:48.338Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:26:10.264Z",
@@ -1171,14 +1210,14 @@
       "videoId": "BV1vZQ2BDEFQ",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1vZQ2BDEFQ&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 323276,
-        "likes": 16609,
-        "comments": 517,
-        "favorites": 9924,
-        "coins": 6460,
-        "shares": 694,
+        "views": 329554,
+        "likes": 16680,
+        "comments": 518,
+        "favorites": 10022,
+        "coins": 6493,
+        "shares": 704,
         "publishedAt": "2026-03-27",
-        "fetchedAt": "2026-12-04T19:52:27.427Z"
+        "fetchedAt": "2026-12-25T17:06:48.334Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:25:54.657Z",
@@ -1210,14 +1249,14 @@
       "videoId": "BV1xWwBzMEkx",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xWwBzMEkx&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 349193,
-        "likes": 25670,
-        "comments": 1066,
-        "favorites": 15141,
-        "coins": 6751,
-        "shares": 652,
+        "views": 355375,
+        "likes": 25707,
+        "comments": 1067,
+        "favorites": 15183,
+        "coins": 6773,
+        "shares": 653,
         "publishedAt": "2026-03-20",
-        "fetchedAt": "2026-12-04T19:52:27.255Z"
+        "fetchedAt": "2026-12-25T17:06:48.317Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:25:27.032Z",
@@ -1249,14 +1288,14 @@
       "videoId": "BV1pUckzCEM9",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1pUckzCEM9&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 682340,
-        "likes": 47367,
+        "views": 691092,
+        "likes": 47424,
         "comments": 650,
-        "favorites": 41243,
-        "coins": 9073,
-        "shares": 832,
+        "favorites": 41297,
+        "coins": 9088,
+        "shares": 836,
         "publishedAt": "2026-03-13",
-        "fetchedAt": "2026-12-04T19:52:27.234Z"
+        "fetchedAt": "2026-12-25T17:06:48.351Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:25:06.060Z",
@@ -1288,14 +1327,14 @@
       "videoId": "BV1x8PCz4ENB",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1x8PCz4ENB&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 1416016,
-        "likes": 108129,
-        "comments": 1070,
-        "favorites": 66836,
-        "coins": 17323,
-        "shares": 3093,
+        "views": 1428003,
+        "likes": 108238,
+        "comments": 1076,
+        "favorites": 66936,
+        "coins": 17394,
+        "shares": 3111,
         "publishedAt": "2026-03-06",
-        "fetchedAt": "2026-12-04T19:52:27.127Z"
+        "fetchedAt": "2026-12-25T17:06:48.058Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:24:34.455Z",
@@ -1327,14 +1366,14 @@
       "videoId": "BV1WCARzpEcM",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WCARzpEcM&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 3807,
-        "likes": 450,
+        "views": 3872,
+        "likes": 452,
         "comments": 10,
-        "favorites": 466,
+        "favorites": 472,
         "coins": 36,
         "shares": 4,
         "publishedAt": "2026-03-03",
-        "fetchedAt": "2026-12-04T19:52:27.090Z"
+        "fetchedAt": "2026-12-25T17:06:48.055Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:24:10.883Z",
@@ -1366,14 +1405,14 @@
       "videoId": "BV1JbZCBvE27",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JbZCBvE27&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 10151,
-        "likes": 1139,
+        "views": 10197,
+        "likes": 1140,
         "comments": 26,
-        "favorites": 1221,
-        "coins": 131,
+        "favorites": 1219,
+        "coins": 133,
         "shares": 11,
         "publishedAt": "2026-02-17",
-        "fetchedAt": "2026-12-04T19:52:27.037Z"
+        "fetchedAt": "2026-12-25T17:06:47.813Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:23:36.459Z",
@@ -1405,14 +1444,14 @@
       "videoId": "BV1FscqzREYS",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FscqzREYS&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 735668,
-        "likes": 28283,
-        "comments": 725,
-        "favorites": 20449,
-        "coins": 8694,
-        "shares": 1633,
+        "views": 747716,
+        "likes": 28362,
+        "comments": 726,
+        "favorites": 20545,
+        "coins": 8739,
+        "shares": 1645,
         "publishedAt": "2026-02-14",
-        "fetchedAt": "2026-12-04T19:52:27.039Z"
+        "fetchedAt": "2026-12-25T17:06:47.804Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:21:27.794Z",
@@ -1444,14 +1483,14 @@
       "videoId": "BV1uX6FBEEKV",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1uX6FBEEKV&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 2642284,
-        "likes": 186915,
-        "comments": 1262,
-        "favorites": 186715,
-        "coins": 32631,
-        "shares": 3376,
+        "views": 2664722,
+        "likes": 187165,
+        "comments": 1269,
+        "favorites": 186945,
+        "coins": 32772,
+        "shares": 3423,
         "publishedAt": "2026-01-30",
-        "fetchedAt": "2026-12-04T19:52:26.934Z"
+        "fetchedAt": "2026-12-25T17:06:47.821Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:21:08.106Z",
@@ -1483,14 +1522,14 @@
       "videoId": "BV1TSzWByE9c",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1TSzWByE9c&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 575876,
-        "likes": 40468,
-        "comments": 551,
-        "favorites": 30174,
-        "coins": 8485,
-        "shares": 1048,
+        "views": 583876,
+        "likes": 40547,
+        "comments": 555,
+        "favorites": 30247,
+        "coins": 8514,
+        "shares": 1055,
         "publishedAt": "2026-01-23",
-        "fetchedAt": "2026-12-04T19:52:26.894Z"
+        "fetchedAt": "2026-12-25T17:06:47.610Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:20:48.440Z",
@@ -1522,14 +1561,14 @@
       "videoId": "BV1yckwBUETv",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yckwBUETv&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 871684,
-        "likes": 54301,
+        "views": 880821,
+        "likes": 54375,
         "comments": 976,
-        "favorites": 43466,
-        "coins": 10009,
-        "shares": 1745,
+        "favorites": 43539,
+        "coins": 10049,
+        "shares": 1758,
         "publishedAt": "2026-01-16",
-        "fetchedAt": "2026-12-04T19:52:26.820Z"
+        "fetchedAt": "2026-12-25T17:06:47.627Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:20:24.187Z",
@@ -1561,14 +1600,14 @@
       "videoId": "BV1FprwBrE1Q",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1FprwBrE1Q&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 707955,
-        "likes": 61194,
+        "views": 714898,
+        "likes": 61254,
         "comments": 565,
-        "favorites": 46964,
-        "coins": 10346,
-        "shares": 1054,
+        "favorites": 47025,
+        "coins": 10374,
+        "shares": 1062,
         "publishedAt": "2026-01-09",
-        "fetchedAt": "2026-12-04T19:52:26.709Z"
+        "fetchedAt": "2026-12-25T17:06:47.781Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:20:01.614Z",
@@ -1600,14 +1639,14 @@
       "videoId": "BV1DapgzDEKo",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1DapgzDEKo&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 248413,
-        "likes": 16669,
-        "comments": 588,
-        "favorites": 6713,
-        "coins": 4558,
-        "shares": 628,
+        "views": 250454,
+        "likes": 16711,
+        "comments": 591,
+        "favorites": 6737,
+        "coins": 4578,
+        "shares": 634,
         "publishedAt": "2025-09-13",
-        "fetchedAt": "2026-12-04T19:52:29.236Z"
+        "fetchedAt": "2026-12-25T17:06:51.726Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:41:18.970Z",
@@ -1639,14 +1678,14 @@
       "videoId": "BV1eUu6z5E63",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1eUu6z5E63&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 16632,
-        "likes": 623,
-        "comments": 65,
-        "favorites": 516,
+        "views": 16779,
+        "likes": 625,
+        "comments": 68,
+        "favorites": 520,
         "coins": 146,
-        "shares": 82,
+        "shares": 83,
         "publishedAt": "2025-07-14",
-        "fetchedAt": "2026-12-04T19:52:29.218Z"
+        "fetchedAt": "2026-12-25T17:06:51.628Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:40:57.270Z",
@@ -1679,14 +1718,14 @@
       "videoId": "BV1WChtz1EMz",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1WChtz1EMz&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 86154,
-        "likes": 9818,
+        "views": 86939,
+        "likes": 9842,
         "comments": 608,
-        "favorites": 3446,
-        "coins": 4176,
+        "favorites": 3464,
+        "coins": 4194,
         "shares": 497,
         "publishedAt": "2025-08-02",
-        "fetchedAt": "2026-12-04T19:52:28.851Z"
+        "fetchedAt": "2026-12-25T17:06:51.202Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:38:03.695Z",
@@ -1718,14 +1757,14 @@
       "videoId": "BV1ayjmz1EeS",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ayjmz1EeS&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 295445,
-        "likes": 20283,
-        "comments": 1890,
-        "favorites": 7438,
-        "coins": 8104,
-        "shares": 1054,
+        "views": 298508,
+        "likes": 20308,
+        "comments": 1894,
+        "favorites": 7471,
+        "coins": 8125,
+        "shares": 1061,
         "publishedAt": "2025-05-27",
-        "fetchedAt": "2026-12-04T19:52:28.841Z"
+        "fetchedAt": "2026-12-25T17:06:51.206Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:37:45.488Z",
@@ -1757,14 +1796,14 @@
       "videoId": "BV1aAfNYpEju",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aAfNYpEju&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 151934,
-        "likes": 16055,
+        "views": 152217,
+        "likes": 16065,
         "comments": 329,
-        "favorites": 2247,
-        "coins": 1802,
-        "shares": 258,
+        "favorites": 2252,
+        "coins": 1808,
+        "shares": 259,
         "publishedAt": "2025-04-02",
-        "fetchedAt": "2026-12-04T19:52:28.682Z"
+        "fetchedAt": "2026-12-25T17:06:50.950Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:37:17.081Z",
@@ -1796,14 +1835,14 @@
       "videoId": "BV1aABQBdENh",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1aABQBdENh&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 721130,
-        "likes": 43588,
-        "comments": 683,
-        "favorites": 29891,
-        "coins": 10625,
-        "shares": 2111,
+        "views": 730331,
+        "likes": 43642,
+        "comments": 684,
+        "favorites": 29953,
+        "coins": 10682,
+        "shares": 2127,
         "publishedAt": "2025-12-26",
-        "fetchedAt": "2026-12-04T19:52:26.738Z"
+        "fetchedAt": "2026-12-25T17:06:47.532Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:19:42.164Z",
@@ -1835,14 +1874,14 @@
       "videoId": "BV1zMqWBREUa",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zMqWBREUa&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 815734,
-        "likes": 71778,
+        "views": 823866,
+        "likes": 71866,
         "comments": 789,
-        "favorites": 47677,
-        "coins": 10528,
-        "shares": 1680,
+        "favorites": 47746,
+        "coins": 10568,
+        "shares": 1692,
         "publishedAt": "2025-12-19",
-        "fetchedAt": "2026-12-04T19:52:26.704Z"
+        "fetchedAt": "2026-12-25T17:06:47.387Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:19:14.917Z",
@@ -1874,14 +1913,14 @@
       "videoId": "BV1yzmgBpEQh",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1yzmgBpEQh&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 938445,
-        "likes": 60151,
-        "comments": 1055,
-        "favorites": 38524,
-        "coins": 12641,
-        "shares": 2372,
+        "views": 949269,
+        "likes": 60243,
+        "comments": 1056,
+        "favorites": 38640,
+        "coins": 12700,
+        "shares": 2390,
         "publishedAt": "2025-12-12",
-        "fetchedAt": "2026-12-04T19:52:26.596Z"
+        "fetchedAt": "2026-12-25T17:06:47.330Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:18:53.507Z",
@@ -1913,14 +1952,14 @@
       "videoId": "BV1p72vBSEvL",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p72vBSEvL&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 602690,
-        "likes": 43455,
+        "views": 610122,
+        "likes": 43512,
         "comments": 690,
-        "favorites": 20980,
-        "coins": 10334,
-        "shares": 1971,
+        "favorites": 21048,
+        "coins": 10380,
+        "shares": 1988,
         "publishedAt": "2025-12-05",
-        "fetchedAt": "2026-12-04T19:52:26.515Z"
+        "fetchedAt": "2026-12-25T17:06:47.258Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:18:25.639Z",
@@ -1952,14 +1991,14 @@
       "videoId": "BV1zpSMBVEp9",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1zpSMBVEp9&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 1047872,
-        "likes": 83665,
-        "comments": 798,
-        "favorites": 66417,
-        "coins": 13384,
-        "shares": 1640,
+        "views": 1057377,
+        "likes": 83751,
+        "comments": 799,
+        "favorites": 66497,
+        "coins": 13426,
+        "shares": 1653,
         "publishedAt": "2025-11-28",
-        "fetchedAt": "2026-12-04T19:52:26.518Z"
+        "fetchedAt": "2026-12-25T17:06:47.290Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:18:03.394Z",
@@ -1989,14 +2028,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:08:31.564Z",
       "stats": {
-        "views": 672443,
-        "likes": 47495,
-        "comments": 713,
-        "favorites": 32802,
-        "coins": 8506,
-        "shares": 1218,
+        "views": 677636,
+        "likes": 47547,
+        "comments": 715,
+        "favorites": 32851,
+        "coins": 8532,
+        "shares": 1224,
         "publishedAt": "2025-11-14",
-        "fetchedAt": "2026-12-04T19:52:26.516Z"
+        "fetchedAt": "2026-12-25T17:06:47.200Z"
       },
       "categories": [
         "虚拟主播",
@@ -2028,14 +2067,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:04:50.880Z",
       "stats": {
-        "views": 570989,
-        "likes": 35412,
-        "comments": 595,
-        "favorites": 22947,
-        "coins": 8318,
-        "shares": 1400,
+        "views": 577399,
+        "likes": 35465,
+        "comments": 596,
+        "favorites": 23007,
+        "coins": 8345,
+        "shares": 1407,
         "publishedAt": "2025-10-07",
-        "fetchedAt": "2026-12-04T19:52:26.378Z"
+        "fetchedAt": "2026-12-25T17:06:47.107Z"
       },
       "categories": [
         "虚拟主播",
@@ -2068,14 +2107,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:04:24.102Z",
       "stats": {
-        "views": 2717,
+        "views": 2719,
         "likes": 259,
         "comments": 32,
         "favorites": 77,
         "coins": 94,
         "shares": 13,
         "publishedAt": "2025-05-22",
-        "fetchedAt": "2026-12-04T19:52:26.284Z"
+        "fetchedAt": "2026-12-25T17:06:47.006Z"
       },
       "categories": [
         "虚拟主播",
@@ -2107,14 +2146,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:03:08.521Z",
       "stats": {
-        "views": 1857217,
-        "likes": 72033,
-        "comments": 905,
-        "favorites": 77778,
-        "coins": 23915,
-        "shares": 4144,
+        "views": 1867841,
+        "likes": 72127,
+        "comments": 907,
+        "favorites": 77839,
+        "coins": 23968,
+        "shares": 4157,
         "publishedAt": "2025-04-10",
-        "fetchedAt": "2026-12-04T19:52:26.277Z"
+        "fetchedAt": "2026-12-25T17:06:47.008Z"
       },
       "categories": [
         "虚拟主播",
@@ -2146,14 +2185,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:02:47.862Z",
       "stats": {
-        "views": 109633,
-        "likes": 11293,
+        "views": 110981,
+        "likes": 11316,
         "comments": 496,
-        "favorites": 4853,
-        "coins": 5944,
-        "shares": 367,
+        "favorites": 4869,
+        "coins": 5950,
+        "shares": 369,
         "publishedAt": "2025-02-12",
-        "fetchedAt": "2026-12-04T19:52:26.231Z"
+        "fetchedAt": "2026-12-25T17:06:46.913Z"
       },
       "categories": [
         "虚拟主播",
@@ -2187,14 +2226,14 @@
       "videoId": "BV12T421i7pX",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV12T421i7pX&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 298835,
-        "likes": 11936,
-        "comments": 889,
-        "favorites": 6487,
-        "coins": 8161,
-        "shares": 971,
+        "views": 301142,
+        "likes": 11958,
+        "comments": 891,
+        "favorites": 6507,
+        "coins": 8176,
+        "shares": 976,
         "publishedAt": "2024-05-28",
-        "fetchedAt": "2026-12-04T19:52:28.684Z"
+        "fetchedAt": "2026-12-25T17:06:50.934Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:36:35.179Z",
@@ -2226,14 +2265,14 @@
       "videoId": "BV1R2421F7Xj",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1R2421F7Xj&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 165327,
-        "likes": 15284,
+        "views": 166693,
+        "likes": 15293,
         "comments": 1625,
-        "favorites": 5910,
-        "coins": 10534,
+        "favorites": 5913,
+        "coins": 10539,
         "shares": 621,
         "publishedAt": "2024-02-22",
-        "fetchedAt": "2026-12-04T19:52:28.672Z"
+        "fetchedAt": "2026-12-25T17:06:50.963Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:36:12.611Z",
@@ -2263,14 +2302,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:02:19.499Z",
       "stats": {
-        "views": 229164,
-        "likes": 16802,
-        "comments": 317,
-        "favorites": 12231,
-        "coins": 6097,
-        "shares": 546,
+        "views": 231247,
+        "likes": 16815,
+        "comments": 318,
+        "favorites": 12252,
+        "coins": 6109,
+        "shares": 547,
         "publishedAt": "2024-11-22",
-        "fetchedAt": "2026-12-04T19:52:26.173Z"
+        "fetchedAt": "2026-12-25T17:06:46.915Z"
       },
       "categories": [
         "虚拟主播",
@@ -2302,14 +2341,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:01:52.603Z",
       "stats": {
-        "views": 131529,
-        "likes": 8818,
-        "comments": 402,
-        "favorites": 4188,
-        "coins": 5270,
-        "shares": 360,
+        "views": 133171,
+        "likes": 8839,
+        "comments": 403,
+        "favorites": 4202,
+        "coins": 5283,
+        "shares": 361,
         "publishedAt": "2024-10-13",
-        "fetchedAt": "2026-12-04T19:52:26.091Z"
+        "fetchedAt": "2026-12-25T17:06:46.738Z"
       },
       "categories": [
         "虚拟主播",
@@ -2341,14 +2380,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:01:25.665Z",
       "stats": {
-        "views": 311549,
-        "likes": 13816,
-        "comments": 580,
-        "favorites": 8077,
-        "coins": 8183,
-        "shares": 779,
+        "views": 314627,
+        "likes": 13870,
+        "comments": 585,
+        "favorites": 8129,
+        "coins": 8215,
+        "shares": 783,
         "publishedAt": "2024-10-03",
-        "fetchedAt": "2026-12-04T19:52:26.067Z"
+        "fetchedAt": "2026-12-25T17:06:46.728Z"
       },
       "categories": [
         "虚拟主播",
@@ -2380,14 +2419,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T21:00:48.267Z",
       "stats": {
-        "views": 7458,
+        "views": 7463,
         "likes": 717,
         "comments": 20,
         "favorites": 176,
         "coins": 110,
         "shares": 8,
         "publishedAt": "2024-07-11",
-        "fetchedAt": "2026-12-04T19:52:26.049Z"
+        "fetchedAt": "2026-12-25T17:06:46.735Z"
       },
       "categories": [
         "虚拟主播",
@@ -2419,14 +2458,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:59:53.094Z",
       "stats": {
-        "views": 4777,
+        "views": 4779,
         "likes": 343,
         "comments": 51,
         "favorites": 127,
         "coins": 180,
         "shares": 20,
         "publishedAt": "2024-07-09",
-        "fetchedAt": "2026-12-04T19:52:25.987Z"
+        "fetchedAt": "2026-12-25T17:06:46.731Z"
       },
       "categories": [
         "虚拟主播",
@@ -2458,14 +2497,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:59:25.590Z",
       "stats": {
-        "views": 800,
+        "views": 803,
         "likes": 34,
         "comments": 23,
         "favorites": 24,
         "coins": 34,
         "shares": 5,
         "publishedAt": "2024-04-06",
-        "fetchedAt": "2026-12-04T19:52:25.895Z"
+        "fetchedAt": "2026-12-25T17:06:46.485Z"
       },
       "categories": [
         "术力口",
@@ -2500,14 +2539,14 @@
       "videoId": "BV1og4y1F7tD",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1og4y1F7tD&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 802931,
-        "likes": 46912,
-        "comments": 2181,
-        "favorites": 29457,
-        "coins": 31642,
-        "shares": 5989,
+        "views": 808952,
+        "likes": 46988,
+        "comments": 2183,
+        "favorites": 29509,
+        "coins": 31715,
+        "shares": 6008,
         "publishedAt": "2023-05-20",
-        "fetchedAt": "2026-12-04T19:52:28.611Z"
+        "fetchedAt": "2026-12-25T17:06:50.962Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:35:53.397Z",
@@ -2537,14 +2576,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:57:12.072Z",
       "stats": {
-        "views": 2357,
+        "views": 2359,
         "likes": 190,
         "comments": 34,
-        "favorites": 108,
+        "favorites": 109,
         "coins": 113,
         "shares": 9,
         "publishedAt": "2023-12-09",
-        "fetchedAt": "2026-12-04T19:52:25.883Z"
+        "fetchedAt": "2026-12-25T17:06:46.484Z"
       },
       "categories": [
         "虚拟主播",
@@ -2576,14 +2615,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:56:29.911Z",
       "stats": {
-        "views": 605745,
-        "likes": 30872,
-        "comments": 706,
-        "favorites": 17811,
-        "coins": 14179,
-        "shares": 1658,
+        "views": 609470,
+        "likes": 30909,
+        "comments": 709,
+        "favorites": 17841,
+        "coins": 14186,
+        "shares": 1663,
         "publishedAt": "2023-11-25",
-        "fetchedAt": "2026-12-04T19:52:25.846Z"
+        "fetchedAt": "2026-12-25T17:06:46.487Z"
       },
       "categories": [
         "虚拟主播",
@@ -2615,14 +2654,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:55:13.398Z",
       "stats": {
-        "views": 736020,
-        "likes": 29983,
-        "comments": 803,
-        "favorites": 16491,
-        "coins": 14711,
-        "shares": 1684,
+        "views": 740754,
+        "likes": 30022,
+        "comments": 804,
+        "favorites": 16534,
+        "coins": 14736,
+        "shares": 1696,
         "publishedAt": "2023-11-18",
-        "fetchedAt": "2026-12-04T19:52:25.739Z"
+        "fetchedAt": "2026-12-25T17:06:46.254Z"
       },
       "categories": [
         "虚拟主播",
@@ -2654,14 +2693,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:54:49.535Z",
       "stats": {
-        "views": 396032,
-        "likes": 19325,
-        "comments": 737,
-        "favorites": 9059,
-        "coins": 10044,
-        "shares": 1137,
+        "views": 398791,
+        "likes": 19343,
+        "comments": 738,
+        "favorites": 9065,
+        "coins": 10058,
+        "shares": 1142,
         "publishedAt": "2023-10-05",
-        "fetchedAt": "2026-12-04T19:52:25.658Z"
+        "fetchedAt": "2026-12-25T17:06:46.215Z"
       },
       "categories": [
         "虚拟主播",
@@ -2693,14 +2732,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:54:26.069Z",
       "stats": {
-        "views": 514451,
-        "likes": 36555,
-        "comments": 1169,
-        "favorites": 14599,
-        "coins": 13527,
-        "shares": 2032,
+        "views": 516532,
+        "likes": 36574,
+        "comments": 1171,
+        "favorites": 14608,
+        "coins": 13533,
+        "shares": 2035,
         "publishedAt": "2023-09-25",
-        "fetchedAt": "2026-12-04T19:52:25.544Z"
+        "fetchedAt": "2026-12-25T17:06:46.214Z"
       },
       "categories": [
         "虚拟主播",
@@ -2733,14 +2772,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:54:06.419Z",
       "stats": {
-        "views": 4329,
+        "views": 4340,
         "likes": 277,
         "comments": 44,
-        "favorites": 108,
+        "favorites": 110,
         "coins": 123,
         "shares": 26,
         "publishedAt": "2023-08-19",
-        "fetchedAt": "2026-12-04T19:52:25.704Z"
+        "fetchedAt": "2026-12-25T17:06:46.054Z"
       },
       "categories": [
         "虚拟主播",
@@ -2772,14 +2811,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:53:33.921Z",
       "stats": {
-        "views": 275901,
-        "likes": 12892,
+        "views": 277902,
+        "likes": 12909,
         "comments": 736,
-        "favorites": 6668,
-        "coins": 7893,
+        "favorites": 6683,
+        "coins": 7905,
         "shares": 1005,
         "publishedAt": "2023-08-07",
-        "fetchedAt": "2026-12-04T19:52:25.700Z"
+        "fetchedAt": "2026-12-25T17:06:45.964Z"
       },
       "categories": [
         "虚拟主播",
@@ -2811,14 +2850,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:53:13.185Z",
       "stats": {
-        "views": 683037,
-        "likes": 63599,
+        "views": 685712,
+        "likes": 63634,
         "comments": 929,
-        "favorites": 30249,
-        "coins": 13204,
-        "shares": 2403,
+        "favorites": 30260,
+        "coins": 13221,
+        "shares": 2413,
         "publishedAt": "2023-05-13",
-        "fetchedAt": "2026-12-04T19:52:25.466Z"
+        "fetchedAt": "2026-12-25T17:06:45.961Z"
       },
       "categories": [
         "虚拟主播",
@@ -2850,14 +2889,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:52:33.415Z",
       "stats": {
-        "views": 2290546,
-        "likes": 101213,
-        "comments": 2412,
-        "favorites": 59041,
-        "coins": 48054,
-        "shares": 7360,
+        "views": 2296915,
+        "likes": 101277,
+        "comments": 2413,
+        "favorites": 59084,
+        "coins": 48081,
+        "shares": 7367,
         "publishedAt": "2023-02-14",
-        "fetchedAt": "2026-12-04T19:52:25.315Z"
+        "fetchedAt": "2026-12-25T17:06:45.692Z"
       },
       "categories": [
         "虚拟主播",
@@ -2892,14 +2931,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:49:30.133Z",
       "stats": {
-        "views": 95310,
-        "likes": 11436,
+        "views": 95398,
+        "likes": 11439,
         "comments": 205,
-        "favorites": 8524,
-        "coins": 3035,
+        "favorites": 8526,
+        "coins": 3039,
         "shares": 717,
         "publishedAt": "2023-09-11",
-        "fetchedAt": "2026-12-04T19:52:25.014Z"
+        "fetchedAt": "2026-12-25T17:06:45.198Z"
       },
       "categories": [
         "原创手书",
@@ -2933,14 +2972,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:47:55.712Z",
       "stats": {
-        "views": 5113,
+        "views": 5119,
         "likes": 553,
         "comments": 102,
         "favorites": 150,
         "coins": 155,
         "shares": 37,
         "publishedAt": "2023-07-17",
-        "fetchedAt": "2026-12-04T19:52:25.013Z"
+        "fetchedAt": "2026-12-25T17:06:45.176Z"
       },
       "categories": [
         "虚拟主播",
@@ -2981,7 +3020,7 @@
         "coins": 34,
         "shares": 9,
         "publishedAt": "2023-06-07",
-        "fetchedAt": "2026-12-04T19:52:24.990Z"
+        "fetchedAt": "2026-12-25T17:06:44.986Z"
       },
       "categories": [
         "虚拟主播",
@@ -3015,14 +3054,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:46:51.150Z",
       "stats": {
-        "views": 4622,
+        "views": 4627,
         "likes": 500,
         "comments": 51,
         "favorites": 168,
         "coins": 171,
         "shares": 26,
         "publishedAt": "2023-02-11",
-        "fetchedAt": "2026-12-04T19:52:24.830Z"
+        "fetchedAt": "2026-12-25T17:06:44.967Z"
       },
       "categories": [
         "虚拟主播",
@@ -3056,14 +3095,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:45:18.862Z",
       "stats": {
-        "views": 76506,
-        "likes": 6107,
+        "views": 76650,
+        "likes": 6109,
         "comments": 166,
-        "favorites": 2831,
-        "coins": 1771,
+        "favorites": 2834,
+        "coins": 1773,
         "shares": 275,
         "publishedAt": "2023-01-13",
-        "fetchedAt": "2026-12-04T19:52:25.126Z"
+        "fetchedAt": "2026-12-25T17:06:46.522Z"
       },
       "categories": [
         "虚拟主播",
@@ -3095,14 +3134,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:52:10.542Z",
       "stats": {
-        "views": 875,
+        "views": 876,
         "likes": 68,
         "comments": 5,
-        "favorites": 16,
+        "favorites": 17,
         "coins": 12,
         "shares": 4,
         "publishedAt": "2022-03-03",
-        "fetchedAt": "2026-12-04T19:52:25.235Z"
+        "fetchedAt": "2026-12-25T17:06:45.683Z"
       },
       "categories": [
         "同人/OC",
@@ -3136,14 +3175,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:44:37.184Z",
       "stats": {
-        "views": 6688,
+        "views": 6689,
         "likes": 787,
         "comments": 23,
         "favorites": 231,
         "coins": 188,
         "shares": 16,
         "publishedAt": "2022-07-07",
-        "fetchedAt": "2026-12-04T19:52:24.826Z"
+        "fetchedAt": "2026-12-25T17:06:44.774Z"
       },
       "categories": [
         "同人/OC",
@@ -3184,7 +3223,7 @@
         "coins": 6,
         "shares": 12,
         "publishedAt": "2022-07-05",
-        "fetchedAt": "2026-12-04T19:52:24.797Z"
+        "fetchedAt": "2026-12-25T17:06:44.684Z"
       },
       "categories": [
         "虚拟主播",
@@ -3218,14 +3257,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:34:37.334Z",
       "stats": {
-        "views": 571580,
-        "likes": 37138,
+        "views": 571909,
+        "likes": 37146,
         "comments": 570,
-        "favorites": 21214,
+        "favorites": 21206,
         "coins": 13037,
-        "shares": 2147,
+        "shares": 2149,
         "publishedAt": "2022-03-03",
-        "fetchedAt": "2026-12-04T19:52:24.597Z"
+        "fetchedAt": "2026-12-25T17:06:44.577Z"
       },
       "categories": [
         "虚拟主播",
@@ -3259,14 +3298,14 @@
       "videoId": "BV1hK4y1U7h7",
       "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1hK4y1U7h7&page=1&high_quality=1&danmaku=0&autoplay=0",
       "stats": {
-        "views": 404245,
-        "likes": 31857,
-        "comments": 645,
-        "favorites": 24244,
-        "coins": 17936,
-        "shares": 3010,
+        "views": 405073,
+        "likes": 31911,
+        "comments": 646,
+        "favorites": 24268,
+        "coins": 17965,
+        "shares": 3012,
         "publishedAt": "2021-03-19",
-        "fetchedAt": "2026-12-04T19:52:28.500Z"
+        "fetchedAt": "2026-12-25T17:06:50.767Z"
       },
       "isDemo": false,
       "createdAt": "2026-12-01T22:35:19.826Z",
@@ -3296,14 +3335,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:51:39.021Z",
       "stats": {
-        "views": 138864,
+        "views": 138933,
         "likes": 7310,
         "comments": 421,
-        "favorites": 3732,
+        "favorites": 3730,
         "coins": 3778,
         "shares": 632,
         "publishedAt": "2021-01-30",
-        "fetchedAt": "2026-12-04T19:52:25.227Z"
+        "fetchedAt": "2026-12-25T17:06:45.662Z"
       },
       "categories": [
         "虚拟主播",
@@ -3337,14 +3376,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:38:03.465Z",
       "stats": {
-        "views": 396102,
-        "likes": 15106,
+        "views": 396642,
+        "likes": 15113,
         "comments": 399,
-        "favorites": 6936,
+        "favorites": 6939,
         "coins": 5002,
         "shares": 575,
         "publishedAt": "2021-08-16",
-        "fetchedAt": "2026-12-04T19:52:24.621Z"
+        "fetchedAt": "2026-12-25T17:06:44.735Z"
       },
       "categories": [
         "虚拟主播",
@@ -3376,14 +3415,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:33:43.244Z",
       "stats": {
-        "views": 69249,
-        "likes": 8563,
+        "views": 69283,
+        "likes": 8566,
         "comments": 330,
         "favorites": 6373,
-        "coins": 7787,
-        "shares": 872,
+        "coins": 7789,
+        "shares": 874,
         "publishedAt": "2021-10-29",
-        "fetchedAt": "2026-12-04T19:52:24.615Z"
+        "fetchedAt": "2026-12-25T17:06:44.494Z"
       },
       "categories": [
         "原创手书",
@@ -3417,14 +3456,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:28:02.833Z",
       "stats": {
-        "views": 396102,
-        "likes": 15106,
+        "views": 396642,
+        "likes": 15113,
         "comments": 399,
-        "favorites": 6936,
+        "favorites": 6939,
         "coins": 5002,
         "shares": 575,
         "publishedAt": "2021-08-16",
-        "fetchedAt": "2026-12-04T19:52:24.621Z"
+        "fetchedAt": "2026-12-25T17:06:44.735Z"
       },
       "categories": [
         "虚拟主播",
@@ -3458,14 +3497,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:27:21.519Z",
       "stats": {
-        "views": 333066,
-        "likes": 28041,
+        "views": 333276,
+        "likes": 28043,
         "comments": 522,
-        "favorites": 11373,
-        "coins": 5930,
-        "shares": 785,
+        "favorites": 11364,
+        "coins": 5932,
+        "shares": 786,
         "publishedAt": "2021-07-23",
-        "fetchedAt": "2026-12-04T19:52:24.620Z"
+        "fetchedAt": "2026-12-25T17:06:45.440Z"
       },
       "categories": [
         "虚拟主播",
@@ -3498,14 +3537,14 @@
       "isDemo": false,
       "createdAt": "2026-12-01T20:51:09.028Z",
       "stats": {
-        "views": 12658,
+        "views": 12685,
         "likes": 1175,
         "comments": 89,
         "favorites": 534,
         "coins": 930,
         "shares": 72,
         "publishedAt": "2020-12-27",
-        "fetchedAt": "2026-12-04T19:52:25.201Z"
+        "fetchedAt": "2026-12-25T17:06:45.437Z"
       },
       "categories": [
         "虚拟主播",
@@ -3522,7 +3561,7 @@
   "publicClients": [
     {
       "name": "MeUmy",
-      "count": 47
+      "count": 48
     },
     {
       "name": "咩栗",
@@ -3706,6 +3745,6 @@
     "甲方终止：DemoA 产出后，因不满意或不可抗力导致稿件终止制作，预付款不可退。"
   ],
   "currentMonth": "2026-12",
-  "statsSyncedAt": "2026-12-04T19:52:29.358Z",
-  "updatedAt": "2026-12-04T19:53:01.559Z"
+  "statsSyncedAt": "2026-12-25T17:06:51.847Z",
+  "updatedAt": "2026-12-25T17:06:51.847Z"
 }
